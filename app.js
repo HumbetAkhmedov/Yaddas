@@ -322,7 +322,7 @@
       (selectedSubject === "all" || question.subject === selectedSubject) &&
       (!searchTerm || searchableText.toLocaleLowerCase("az").includes(searchTerm));
     const filteredQuestions = allQuestions.filter((question) =>
-      matchesFilter(question, [question.question, ...question.options].join(" "))
+      matchesFilter(question, [question.question, ...question.options, question.note || ""].join(" "))
     );
     const filteredTheory = theoryQuestions.filter((question) =>
       matchesFilter(question, `${question.question} ${question.answer}`)
@@ -343,6 +343,12 @@
       answer.textContent = correctAnswer;
       answer.setAttribute("aria-label", `Düzgün cavab: ${correctAnswer}`);
       card.append(subject, title, answer);
+      if (question.note) {
+        const note = document.createElement("p");
+        note.className = "question-note";
+        note.textContent = `Qeyd: ${question.note}`;
+        card.append(note);
+      }
       return card;
     });
     const theoryHeading = document.createElement("h3");

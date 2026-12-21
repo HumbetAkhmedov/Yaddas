@@ -6,7 +6,7 @@ window.QUESTIONS = [
     "question": "Multikulturalizm sözü latın mənşəli hansı mənanı verir?",
     "options": [
       "Obyekt müxtəlifliyin mövcudluğu, predmet isə onun qorunması və tənzimlənməsidir.",
-      "Etnik-mədəni müxtəlifliyə münasibətdə dövlətin konkret siyasəti.",
+      "Multikulturalizm ilk növbədə sosial hadisə kimi özünü göstərir.",
       "Çoxmədəniyyətlilik: multi çox, cultura mədəniyyət deməkdir.",
       "Multikultural münasibətlərin tarixi şəraitini və inkişafını anlamaq."
     ],
@@ -162,7 +162,7 @@ window.QUESTIONS = [
       "Geniş mənada çoxmədəniyyətliliyin sinonimi, dar mənada müxtəlifliyin qorunmasıdır.",
       "Fənn tarix, sosiologiya, politologiya, hüquq və kulturologiyanın biliklərindən istifadə edir.",
       "Həyat tərzi gündəlik birgəyaşayışdır, siyasət modeli isə dövlətin məqsədli tədbirləridir.",
-      "Obyektlərin oxşar və fərqli cəhətlərini üzə çıxarmaq."
+      "Obyektlərin oxşar və fərqli cəhətlərini müəyyənləşdirmək."
     ],
     "correctIndex": 3,
     "weight": 1,
@@ -175,7 +175,7 @@ window.QUESTIONS = [
     "options": [
       "Bu müxtəlifliyin qorunması, tənzimlənməsi və ona münasibət.",
       "İnterdisiplinar, müxtəlif elmlərin biliklərini birləşdirən fənn.",
-      "Hadisələrin kəmiyyət göstəricilərini müəyyənləşdirmək.",
+      "Obyektin kəmiyyət xüsusiyyətlərini ölçü vahidləri ilə müəyyənləşdirmək.",
       "Multikulturalizmi sosial hadisə və münasibətlər kimi araşdırır."
     ],
     "correctIndex": 2,
@@ -230,7 +230,7 @@ window.QUESTIONS = [
     "question": "Multikulturalizmin həyat tərzinə çevrilməsi nəyi ifadə edir?",
     "options": [
       "Cəmiyyətdəki etnik, dini, irqi və mədəni müxtəlifliklərin qorunması.",
-      "Sosial hadisə.",
+      "Etnik-mədəni müxtəlifliyə münasibətdə dövlətin konkret siyasəti.",
       "Müxtəlif mədəniyyətlərə hörmət və tolerantlığın gündəlik davranışa çevrilməsi.",
       "Dövlətin etnik-mədəni müxtəlifliyə dair konkret siyasəti."
     ],
@@ -269,7 +269,7 @@ window.QUESTIONS = [
   {
     "id": "multikulturalizm-020",
     "subject": "multiculturalism",
-    "question": "Pol Dyumoçelin təsnifatında dövlət siyasətini nəzərdə tutan məna hansıdır?",
+    "question": "Paul Dumouchel (mühazirədə “Pol Dyumoçel”) təsnifatında dövlət siyasətini nəzərdə tutan məna hansıdır?",
     "options": [
       "Müxtəlif mədəniyyətlərə hörmət və tolerantlığın gündəlik davranışa çevrilməsi.",
       "Təbiət üçün biomüxtəliflik nə qədər zəruridirsə, bəşəriyyət üçün də mədəni müxtəliflik zəruridir.",
@@ -278,7 +278,8 @@ window.QUESTIONS = [
     ],
     "correctIndex": 3,
     "weight": 1,
-    "source": "Mühazirə 1"
+    "source": "Mühazirə 1",
+    "note": "Mühazirədə ad fonetik olaraq “Pol Dyumoçel” yazılıb; standart latın yazılışı Paul Dumouchel-dir."
   },
   {
     "id": "multikulturalizm-021",
@@ -367,7 +368,7 @@ window.QUESTIONS = [
   {
     "id": "multikulturalizm-027",
     "subject": "multiculturalism",
-    "question": "Fənnin interdissiplinar olması nə ilə əsaslandırılır?",
+    "question": "Fənnin interdisiplinar olması nə ilə əsaslandırılır?",
     "options": [
       "Fənn tarix, sosiologiya, politologiya, hüquq və kulturologiyanın biliklərindən istifadə edir.",
       "Mədəni müxtəliflik bəşəriyyət üçün biomüxtəliflik qədər zəruridir.",
@@ -467,7 +468,7 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Multikulturalizmə giriş fənninin nəzəri-idraki funksiyası hansı fəaliyyətlə bağlıdır?",
     "options": [
-      "Sosial hadisə.",
+      "Müşahidəçinin tədqiq olunan prosesdə iştirak edib-etməməsi.",
       "Multikulturalizm haqqında nəzəri biliklərin toplanması və elmi təhlili.",
       "Dövlətin etnik-mədəni müxtəlifliyə dair konkret siyasəti.",
       "Cəmiyyətdə mövcud olan etnik-mədəni müxtəliflik."
@@ -497,7 +498,7 @@ window.QUESTIONS = [
     "options": [
       "Çoxmədəniyyətlilik: multi çox, cultura mədəniyyət deməkdir.",
       "Cəmiyyətdəki etnik, dini, irqi və mədəni müxtəlifliklərin qorunması.",
-      "Sosial hadisə.",
+      "Ayrı-ayrı faktlardan ümumi nəticəyə gəlmək.",
       "Fərdi azadlıq, bərabər hüquqlar və seçim imkanları."
     ],
     "correctIndex": 3,
@@ -733,7 +734,7 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Dinin cəmiyyətdəki funksional izahı nəyi nəzərdə tutur?",
     "options": [
-      "Ruhani varlıqlara inam.",
+      "Canlı və cansız varlıqlarda ruhların mövcudluğuna inam.",
       "Müqəddəsin sirli, heyrətləndirici və cəlbedici təcrübəsi.",
       "Dinin cəmiyyətdə yerinə yetirdiyi sosial və mədəni vəzifələri.",
       "Dinin kollektiv həmrəylik və sosial inteqrasiya yaratması."
@@ -792,7 +793,7 @@ window.QUESTIONS = [
       "Əşyalarda fövqəltəbii qüvvə və ya ruh olduğuna dair təsəvvürə.",
       "Təbiət qüvvələrinin və obyektlərinin ilahiləşdirilməsinə.",
       "Müqəddəs və adi sahələrin ayrılması, habelə inancın icmanı birləşdirməsi.",
-      "Tək Tanrıya inam."
+      "Mənəvi dayaq, həyatın mənalandırılması və psixoloji təsəlli."
     ],
     "correctIndex": 2,
     "weight": 1,
@@ -832,7 +833,7 @@ window.QUESTIONS = [
     "question": "Totemizm və animizm hansı cəhətə görə fərqlənir?",
     "options": [
       "Üç əsas element: dini şüur, dini fəaliyyət və dini təşkilat.",
-      "Ruhani varlıqlara inam.",
+      "Müqəddəs və adi sahələrin ayrılması, habelə inancın icmanı birləşdirməsi.",
       "Müqəddəsin sirli, heyrətləndirici və cəlbedici təcrübəsi.",
       "Totemizm qrupun müqəddəs totemlə qohumluğunu, animizm ruhların mövcudluğunu vurğulayır."
     ],
@@ -932,7 +933,7 @@ window.QUESTIONS = [
       "Ortaq müqəddəs inanc və ayinlərin kollektiv həmrəylik yaratması.",
       "Dua, ibadət, mərasim və qurbanvermə.",
       "Üç əsas element: dini şüur, dini fəaliyyət və dini təşkilat.",
-      "Ruhani varlıqlara inam."
+      "Canlı və cansız varlıqlarda ruhların mövcudluğuna inam."
     ],
     "correctIndex": 0,
     "weight": 1,
@@ -973,8 +974,8 @@ window.QUESTIONS = [
     "options": [
       "Brahmanların kasta imtiyazları ilə hamı üçün qurtuluş və bərabərlik ideyası ziddiyyət təşkil edirdi.",
       "E.ə. VI–V əsrlərdə, I minilliyin ortalarında.",
-      "Üç bölmədən.",
-      "Eramızın V əsrində."
+      "Qanun və təlim; Buddanın öyrətdiyi yol.",
+      "Doğum, ölüm və yenidən doğulma dövranı."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -1044,7 +1045,7 @@ window.QUESTIONS = [
       "Hindistan sərhədlərini aşaraq müxtəlif xalqlar arasında yayılması.",
       "Rahiblərin və rahibələrin intizamını, monastır qaydalarını.",
       "Buddanın moizələrini, söhbətlərini və təlimlərini.",
-      "XIX əsrin sonlarından."
+      "Dünyəvi hökmdar və ya Budda kimi böyük ruhani müəllim."
     ],
     "correctIndex": 0,
     "weight": 1,
@@ -1085,7 +1086,7 @@ window.QUESTIONS = [
     "options": [
       "Hindistan sərhədlərini aşaraq müxtəlif xalqlar arasında yayılması.",
       "Əməllərin sonrakı taleyə və yenidən doğuluşa təsiri.",
-      "XIX əsrdə.",
+      "E.ə. VI–V əsrlərdə, I minilliyin ortalarında.",
       "Doğum, ölüm və yenidən doğulma dövranı."
     ],
     "correctIndex": 1,
@@ -1095,30 +1096,32 @@ window.QUESTIONS = [
   {
     "id": "multikulturalizm-079",
     "subject": "multiculturalism",
-    "question": "Buddizmdə “Maya” nədir?",
+    "question": "Mühazirədə Buddizm kontekstində “Maya” anlayışı necə izah edilir?",
     "options": [
-      "Dünyanı dəyişməz həqiqət kimi göstərən illüziya.",
-      "Zen buddizminin.",
-      "Budda, Dharma və Sanqha.",
-      "Buddist rahiblər və rahibələr icması."
+      "İnsanın həqiqəti dərk edib qurtuluşa çatmasına mane olan illüziya.",
+      "Dukkha varlığın əzablı və qənaətbəxşsiz təbiətini bildirən Buddist anlayışdır.",
+      "Anicca bütün hadisələrin dəyişkən və qeyri-sabit olmasını ifadə edir.",
+      "Anatta daimi, müstəqil və dəyişməz mənliyin olmadığını bildirir."
     ],
     "correctIndex": 0,
     "weight": 1,
-    "source": "Mühazirə 3"
+    "source": "Mühazirə 3",
+    "note": "Mühazirədə Maya həqiqəti dərk edib qurtuluşa çatmağa mane olan amil kimi təqdim edilir. Buddizmin əsas üç nişanı Dukkha, Anicca və Anatta-dır; Maya bu üçlükdən biri deyil."
   },
   {
     "id": "multikulturalizm-080",
     "subject": "multiculturalism",
-    "question": "UNESCO Buddizmin yaranma tarixini hansı il kimi qəbul etmişdir?",
+    "question": "Mühazirədə UNESCO-ya istinadla Buddizmin yaranması üçün hansı il göstərilir?",
     "options": [
-      "Dünyanı dəyişməz həqiqət kimi göstərən illüziya.",
-      "Dünyəvi hökmdar və ya Budda kimi böyük ruhani müəllim.",
-      "Başın qırxılması və sadə sarı-narıncı rahib geyimi.",
-      "E.ə. 544-cü il."
+      "E.ə. 544-cü il (mühazirədə UNESCO-ya istinadla verilən tarix).",
+      "E.ə. 623-cü il, UNESCO-nun Lumbini səhifəsində Buddanın doğum tarixi kimi göstərilir.",
+      "E.ə. V əsrin ortaları, Buddanın yaşadığı dövr üçün işlədilən tarixləndirmələrdən biri.",
+      "E.ə. 563-cü il, bəzi ənənəvi xronologiyalarda Buddanın doğum tarixi kimi qeyd olunur."
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "weight": 1,
-    "source": "Mühazirə 3"
+    "source": "Mühazirə 3",
+    "note": "Mühazirədə e.ə. 544-cü il UNESCO-ya aid edilir, lakin Buddizmin yaranma tarixində yekdil mövqe yoxdur. UNESCO-nun Lumbini səhifəsində e.ə. 623-cü il Buddanın doğum tarixi kimi verilir, Buddizmin yaranma tarixi kimi yox."
   },
   {
     "id": "multikulturalizm-081",
@@ -1156,7 +1159,7 @@ window.QUESTIONS = [
       "Kasta imtiyazlarına və brahmanların üstünlüyünə etiraz edən təlim kimi.",
       "E.ə. VI–V əsrlərdə, I minilliyin ortalarında.",
       "Oyanmış və ya aydınlanmış şəxs.",
-      "Dharma və ya Buddadharma."
+      "Rahiblərin və rahibələrin intizamını, monastır qaydalarını."
     ],
     "correctIndex": 0,
     "weight": 1,
@@ -1181,10 +1184,10 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Buddizmdə Tripitakanın Vinaya-pitaka hissəsi əsasən hansı məsələləri tənzimləyir?",
     "options": [
-      "Siddhartha Qautama.",
+      "Zehni sakitləşdirmək, diqqət və təmkin yaratmaq.",
       "Hindistan sərhədlərini aşaraq müxtəlif xalqlar arasında yayılması.",
       "Rahiblərin və rahibələrin intizamını, monastır qaydalarını.",
-      "XIX əsrdə."
+      "Buddanın qanun və təlimi, yəni izlənəcək ruhani yol."
     ],
     "correctIndex": 2,
     "weight": 1,
@@ -1195,9 +1198,9 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Tripitakanın Sutra-pitaka hissəsi hansı mətnləri ehtiva edir?",
     "options": [
-      "Eramızın V əsrində.",
+      "Cənub buddizmi, əsasən Cənub-Şərqi Asiya.",
       "Buddanın moizələrini, söhbətlərini və təlimlərini.",
-      "Zen buddizminin.",
+      "Qanun və təlim; Buddanın öyrətdiyi yol.",
       "Budda, Dharma və Sanqha."
     ],
     "correctIndex": 1,
@@ -1435,7 +1438,7 @@ window.QUESTIONS = [
     "options": [
       "Məkkə; müsəlmanlar namazda Kəbəyə tərəf yönəlirlər.",
       "Tövhid: Allahın təkliyinə inam.",
-      "Məhəmməd peyğəmbər.",
+      "Şri-Lanka, Myanma, Tailand, Kamboca və Laos.",
       "Dünyəvi həyatdan imtina edən, həqiqət axtaran zahid və sərgərdan həyat."
     ],
     "correctIndex": 0,
@@ -1475,7 +1478,7 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "İslam sözünün ərəb dilindəki kökü hansı məna ilə əlaqələndirilir?",
     "options": [
-      "Məhəmməd peyğəmbər.",
+      "Fiziki səfər və ibadətlə yanaşı maddi imkan tələb etməsi.",
       "Silm sözü sülh mənasını verir; İslam isə Allaha təslim olmağı bildirir.",
       "Məkkə; müsəlmanlar namazda Kəbəyə tərəf yönəlirlər.",
       "Dünyəvi həyatdan imtina edən, həqiqət axtaran zahid və sərgərdan həyat."
@@ -1520,7 +1523,7 @@ window.QUESTIONS = [
       "Məkkə; müsəlmanlar namazda Kəbəyə tərəf yönəlirlər.",
       "Dünyəvi həyatdan imtina edən, həqiqət axtaran zahid və sərgərdan həyat.",
       "Müsəlmanların 622-ci ildə Məkkədən Mədinəyə hicrəti.",
-      "Şirk və çoxallahlılıq."
+      "Ən uzun surə Bəqərə, ən qısa surə Kövsərdir."
     ],
     "correctIndex": 2,
     "weight": 1,
@@ -1543,9 +1546,9 @@ window.QUESTIONS = [
   {
     "id": "multikulturalizm-111",
     "subject": "multiculturalism",
-    "question": "Məhəmməd peyğəmbərin Məkkəni fəth etməsi  hansı ilə aid edilir?",
+    "question": "Məhəmməd peyğəmbərin Məkkəni fəth etməsi hansı ilə aid edilir?",
     "options": [
-      "630-cu il.",
+      "630-cu il (Hicrətin 8-ci ili).",
       "Müsəlmanların dini həyatını nəzarətdə saxlamaq üçün ruhani idarələrin yaradılması.",
       "Müsəlman ruhanilərini idarə etmək və çar hakimiyyətinin nəzarətini təmin etmək.",
       "İdarə heyətində 4 şiə və 3 sünni; şeyxülislam sədr, müfti müavin idi."
@@ -1574,9 +1577,9 @@ window.QUESTIONS = [
     "question": "Abbasilər dövründə İslam sivilizasiyasının inkişafına əsas töhfələrdən biri nə olmuşdur?",
     "options": [
       "İbadətin bədənlə, mal-mülklə və ya hər ikisi ilə icrasına görə.",
-      "Gündə beş dəfə.",
+      "Fiziki səfər və ibadətlə yanaşı maddi imkan tələb etməsi.",
       "Bağdadda Beytül-Hikmənin yaradılması, tərcümə və elm mərkəzinin inkişafı.",
-      "Səvm və ya siyam."
+      "Rahiblərin və rahibələrin intizamını, monastır qaydalarını."
     ],
     "correctIndex": 2,
     "weight": 1,
@@ -1602,7 +1605,7 @@ window.QUESTIONS = [
     "question": "İslamın Allah təsəvvüründə antropomorfizmin rədd edilməsi nə deməkdir?",
     "options": [
       "Allahın insan bədəni və insana bənzər surətdə təsəvvür edilməsinin rəddi.",
-      "Şirk və çoxallahlılıq.",
+      "İbadətin bədənlə, mal-mülklə və ya hər ikisi ilə icrasına görə.",
       "Silm sözü sülh mənasını verir; İslam isə Allaha təslim olmağı bildirir.",
       "Qüreyş qəbiləsinin Haşim nəslindən."
     ],
@@ -1615,8 +1618,8 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Nübüvvət inancı İslamın hansı etiqad əsasını ifadə edir?",
     "options": [
-      "Gündə beş dəfə.",
-      "Səvm və ya siyam.",
+      "Cənub buddizmi, əsasən Cənub-Şərqi Asiya.",
+      "Ən uzun surə Bəqərə, ən qısa surə Kövsərdir.",
       "Maldan müəyyən payın ehtiyacı olanlara verilməsi və malın təmizlənməsi.",
       "Allahın insanlara peyğəmbərlər göndərməsinə inam."
     ],
@@ -1632,7 +1635,7 @@ window.QUESTIONS = [
       "İdarə heyətində 4 şiə və 3 sünni; şeyxülislam sədr, müfti müavin idi.",
       "BDU nəzdində İlahiyyat fakültəsinin yaradılması.",
       "Ölümdən sonrakı həyat, dirilmə, haqq-hesab və axirət.",
-      "2018-ci ildə."
+      "Ən uzun surə Bəqərə, ən qısa surə Kövsərdir."
     ],
     "correctIndex": 2,
     "weight": 1,
@@ -1658,7 +1661,7 @@ window.QUESTIONS = [
     "question": "Qurani-Kərimdə ən uzun və ən qısa surələr hansılardır?",
     "options": [
       "Ən uzun surə Bəqərə, ən qısa surə Kövsərdir.",
-      "Səvm və ya siyam.",
+      "Qüreyş qəbiləsinin Haşim nəslindən.",
       "Maldan müəyyən payın ehtiyacı olanlara verilməsi və malın təmizlənməsi.",
       "Fiziki səfər və ibadətlə yanaşı maddi imkan tələb etməsi."
     ],
@@ -1672,8 +1675,8 @@ window.QUESTIONS = [
     "question": "Təfsir əsərlərinin əsas vəzifəsi nədir?",
     "options": [
       "BDU nəzdində İlahiyyat fakültəsinin yaradılması.",
-      "2018-ci ildə.",
-      "8 dekabr 1991-ci ildə.",
+      "Fiziki səfər və ibadətlə yanaşı maddi imkan tələb etməsi.",
+      "114 surədən ibarətdir və 23 il ərzində nazil olmuşdur.",
       "Quran ayələrinin mənasını, nazilolma şəraitini və məzmununu izah etmək."
     ],
     "correctIndex": 3,
@@ -1702,7 +1705,7 @@ window.QUESTIONS = [
       "Maldan müəyyən payın ehtiyacı olanlara verilməsi və malın təmizlənməsi.",
       "İbadətin bədənlə, mal-mülklə və ya hər ikisi ilə icrasına görə.",
       "Fiziki səfər və ibadətlə yanaşı maddi imkan tələb etməsi.",
-      "Təxminən 85–90 faizi."
+      "Müsəlmanların 622-ci ildə Məkkədən Mədinəyə hicrəti."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -1742,7 +1745,7 @@ window.QUESTIONS = [
     "question": "Zəkatın İslam ibadətləri içərisində fərqləndirici cəhəti nədir?",
     "options": [
       "Fiziki səfər və ibadətlə yanaşı maddi imkan tələb etməsi.",
-      "Təxminən 85–90 faizi.",
+      "114 surədən ibarətdir və 23 il ərzində nazil olmuşdur.",
       "Maldan müəyyən payın ehtiyacı olanlara verilməsi və malın təmizlənməsi.",
       "Hənəfi, Şafii, Maliki və Hənbəli."
     ],
@@ -1755,7 +1758,7 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Həcc ibadəti hansı xüsusiyyətinə görə həm bədən, həm də mal ilə edilən ibadət sayılır?",
     "options": [
-      "8 dekabr 1991-ci ildə.",
+      "Allahın insanlara peyğəmbərlər göndərməsinə inam.",
       "Fiziki səfər və ibadətlə yanaşı maddi imkan tələb etməsi.",
       "Bakı 2009-cu, Naxçıvan 2018-ci ildə.",
       "Şiə və sünni müsəlmanların birgə, vahid məkanda cümə namazı qılması."
@@ -1841,7 +1844,7 @@ window.QUESTIONS = [
     "options": [
       "Şiə və sünni müsəlmanların birgə, vahid məkanda cümə namazı qılması.",
       "Çar Rusiyasının köçürmə siyasəti və sektant xristianların Qafqaza yerləşdirilməsi.",
-      "22–23 may 2002-ci ildə.",
+      "Fiziki səfər və ibadətlə yanaşı maddi imkan tələb etməsi.",
       "657-ci ildə Siffin döyüşündən sonrakı hakimlik məsələsi və arbitrajla."
     ],
     "correctIndex": 3,
@@ -1912,7 +1915,7 @@ window.QUESTIONS = [
       "İmamətin və rəhbərliyin Əliyə və onun nəslinə məxsus olması iddiası.",
       "İmamiyyə, İsmailiyyə və Zeydiyyə.",
       "İslam təhsilini və dini bilikləri yaymaq, ruhani kadrlar yetişdirmək.",
-      "Zeyd ibn Əli."
+      "Fiziki səfər və ibadətlə yanaşı maddi imkan tələb etməsi."
     ],
     "correctIndex": 2,
     "weight": 1,
@@ -1923,7 +1926,7 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "XIX əsrdə Rusiya imperiyasının Şimali Azərbaycanda müsəlman dini həyatına nəzarət siyasəti hansı tədbirlə müşayiət olunmuşdur?",
     "options": [
-      "22–23 may 2002-ci ildə.",
+      "İslam təhsilini və dini bilikləri yaymaq, ruhani kadrlar yetişdirmək.",
       "Müsəlmanların dini həyatını nəzarətdə saxlamaq üçün ruhani idarələrin yaradılması.",
       "Azərbaycanda tarixi dini müxtəlifliyin və tolerant birgəyaşayışın davam etdiyini.",
       "Alban kilsəsinin apostol mənşəyini və alban abidələrinin özünəməxsus tarix-memarlıq kimliyini."
@@ -1952,7 +1955,7 @@ window.QUESTIONS = [
     "question": "1944-cü ildə Bakıda yaradılan Zaqafqaziya Müsəlmanları Ruhani İdarəsinin rəhbərliyində məzhəb təmsilçiliyi necə qurulmuşdu?",
     "options": [
       "İmamiyyə, İsmailiyyə və Zeydiyyə.",
-      "Zeyd ibn Əli.",
+      "Fiziki səfər və ibadətlə yanaşı maddi imkan tələb etməsi.",
       "657-ci ildə Siffin döyüşündən sonrakı hakimlik məsələsi və arbitrajla.",
       "İdarə heyətində 4 şiə və 3 sünni; şeyxülislam sədr, müfti müavin idi."
     ],
@@ -2037,8 +2040,8 @@ window.QUESTIONS = [
     "options": [
       "657-ci ildə Siffin döyüşündən sonrakı hakimlik məsələsi və arbitrajla.",
       "Çar Rusiyasının köçürmə siyasəti və sektant xristianların Qafqaza yerləşdirilməsi.",
-      "VII əsrdə ərəb fəthləri ilə.",
-      "Qafqaz Albaniyası."
+      "Şiə və sünni müsəlmanların birgə, vahid məkanda cümə namazı qılması.",
+      "İdarə heyətində 4 şiə və 3 sünni; şeyxülislam sədr, müfti müavin idi."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -2077,10 +2080,10 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Alban abidələrinin memarlıq və dini atributlarının araşdırılması hansı məsələnin öyrənilməsinə imkan verir?",
     "options": [
-      "VII əsrdə ərəb fəthləri ilə.",
-      "Qafqaz Albaniyası.",
+      "Müsəlman ruhanilərini idarə etmək və çar hakimiyyətinin nəzarətini təmin etmək.",
+      "Azərbaycanda tarixi dini müxtəlifliyin və tolerant birgəyaşayışın davam etdiyini.",
       "Alban kilsəsinin apostol mənşəyini və alban abidələrinin özünəməxsus tarix-memarlıq kimliyini.",
-      "Zərdüştilik."
+      "Çar Rusiyasının köçürmə siyasəti və sektant xristianların Qafqaza yerləşdirilməsi."
     ],
     "correctIndex": 2,
     "weight": 1,
@@ -2091,10 +2094,10 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Şəki rayonunun Kiş kəndində bərpa edilən məbəd hansı ənənə ilə bağlıdır?",
     "options": [
-      "Qurani-Kərim.",
+      "İncil (Bibliya), xristianlığın müqəddəs kitabı.",
       "Həvari Yeliseyin təbliği və Alban apostol kilsəsi ənənəsi ilə.",
       "Tövhid: Allahın təkliyinə inam.",
-      "Məhəmməd peyğəmbər."
+      "BDU nəzdində İlahiyyat fakültəsinin yaradılması."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -2105,10 +2108,10 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Xristianlığın müqəddəs kitabı hansıdır?",
     "options": [
-      "Bibliya.",
+      "İncil (Bibliya), xristianlığın müqəddəs kitabı.",
       "Həvari dövründə Albaniyaya gəliş, Urnayr dövründə dövlət dini olması və sonrakı konfessiyaların birgə mövcudluğu.",
-      "İsa Məsihin təlimi.",
-      "Xaç."
+      "Bakı 2009-cu, Naxçıvan 2018-ci ildə.",
+      "Siryani, arami və yunan dillərindən."
     ],
     "correctIndex": 0,
     "weight": 1,
@@ -2145,10 +2148,10 @@ window.QUESTIONS = [
   {
     "id": "multikulturalizm-154",
     "subject": "multiculturalism",
-    "question": "Xristianlığın Qafqaz Albaniyasına nüfuz etməsi  hansı dövrlə əlaqələndirilir?",
+    "question": "Xristianlığın Qafqaz Albaniyasına nüfuz etməsi hansı dövrlə əlaqələndirilir?",
     "options": [
-      "Xaç.",
-      "Eramızın ilk əsrləri, həvarilər dövrü və Qafqaz Albaniyası vasitəsilə.",
+      "Rusiyanın köçürmə siyasəti və neft sənayesinin yaratdığı immiqrasiya ilə.",
+      "Eramızın ilk əsrləri: həvarilərin təbliği və xristianlığın Qafqaz Albaniyasında yayılması.",
       "Qafqazın ən qədim apostol mənşəli xristian məbədlərindən biridir.",
       "313-cü ildə Konstantinin qadağanı götürməsindən və Urnayrın xristianlığı dövlət dini elan etməsindən sonra."
     ],
@@ -2162,8 +2165,8 @@ window.QUESTIONS = [
     "question": "Kiş kilsəsinin tarixi əhəmiyyəti necə izah olunur?",
     "options": [
       "Qafqazın ən qədim apostol mənşəli xristian məbədlərindən biridir.",
-      "2001-ci il.",
-      "2008-ci il.",
+      "İncil (Bibliya), xristianlığın müqəddəs kitabı.",
+      "Ölümdən sonrakı həyat, dirilmə, haqq-hesab və axirət.",
       "Pravoslavlıq, katoliklik, protestantlıq və lüteranlıq."
     ],
     "correctIndex": 0,
@@ -2176,7 +2179,7 @@ window.QUESTIONS = [
     "question": "Azərbaycanda xristianlığın yayılmasının qrekofil dövrü hansı hadisədən sonra başlanır?",
     "options": [
       "XIX əsrdə çar Rusiyasının köçürmə siyasəti ilə.",
-      "1815-ci il.",
+      "Eramızın ilk əsrləri: həvarilərin təbliği və xristianlığın Qafqaz Albaniyasında yayılması.",
       "Dinlərarası tolerantlıq və icmalar arasında qarşılıqlı yardımlaşmanın.",
       "313-cü ildə Konstantinin qadağanı götürməsindən və Urnayrın xristianlığı dövlət dini elan etməsindən sonra."
     ],
@@ -2192,7 +2195,7 @@ window.QUESTIONS = [
       "313-cü ildə Konstantinin qadağanı götürməsindən və Urnayrın xristianlığı dövlət dini elan etməsindən sonra.",
       "Siryani, arami və yunan dillərindən.",
       "Kilsə iyerarxiyasının və ruhaniliyin yaranması, kilsələrin tikilməsi.",
-      "Bərdə şəhərinə."
+      "Fiziki səfər və ibadətlə yanaşı maddi imkan tələb etməsi."
     ],
     "correctIndex": 2,
     "weight": 1,
@@ -2231,9 +2234,9 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "1836-cı ildə Alban kilsəsinin ləğvi hansı qərarla əlaqələndirilir?",
     "options": [
-      "Bərdə şəhərinə.",
-      "2003-cü ildə.",
-      "2006-cı ildə.",
+      "Qəbələ rayonunun Nic (Nij) qəsəbəsi.",
+      "Siryani, arami və yunan dillərindən.",
+      "Bakı 2009-cu, Naxçıvan 2018-ci ildə.",
       "Rusiya çarı I Nikolayın 1836-cı il fərmanı ilə."
     ],
     "correctIndex": 3,
@@ -2315,10 +2318,10 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Pravoslav kilsələrinin tikintisində müsəlman və yəhudilərin yardımı hansı xüsusiyyətin nümunəsi kimi verilir?",
     "options": [
-      "1815-ci il.",
+      "Pravoslavlıq, katoliklik, protestantlıq və lüteranlıq.",
       "Dinlərarası tolerantlıq və icmalar arasında qarşılıqlı yardımlaşmanın.",
       "1850-ci illərdə hərbçi katoliklərin Qafqaza sürgün edilməsi ilə.",
-      "1895-ci il."
+      "Fiziki səfər və ibadətlə yanaşı maddi imkan tələb etməsi."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -2331,7 +2334,7 @@ window.QUESTIONS = [
     "options": [
       "1850-ci illərdə hərbçi katoliklərin Qafqaza sürgün edilməsi ilə.",
       "Siryani, arami və yunan dillərindən.",
-      "Bərdə şəhərinə.",
+      "Pravoslavlıq, katoliklik, protestantlıq və lüteranlıq.",
       "Rusiya çarı I Nikolayın 1836-cı il fərmanı ilə."
     ],
     "correctIndex": 0,
@@ -2414,7 +2417,7 @@ window.QUESTIONS = [
     "question": "Xristianlığın Azərbaycanda yayılmış qolları sırasında hansı dörd istiqamət göstərilir?",
     "options": [
       "XIX əsrdə çar Rusiyasının köçürmə siyasəti ilə.",
-      "1815-ci il.",
+      "Rusiya çarı I Nikolayın 1836-cı il fərmanı ilə.",
       "Pravoslavlıq, katoliklik, protestantlıq və lüteranlıq.",
       "Dinlərarası tolerantlıq və icmalar arasında qarşılıqlı yardımlaşmanın."
     ],
@@ -2430,7 +2433,7 @@ window.QUESTIONS = [
       "Kilsə iyerarxiyasının və ruhaniliyin yaranması, kilsələrin tikilməsi.",
       "Rusiyanın köçürmə siyasəti və neft sənayesinin yaratdığı immiqrasiya ilə.",
       "Siryani, arami və yunan dillərindən.",
-      "Bərdə şəhərinə."
+      "1850-ci illərdə hərbçi katoliklərin Qafqaza sürgün edilməsi ilə."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -2443,8 +2446,8 @@ window.QUESTIONS = [
     "options": [
       "Həvari dövründə Albaniyaya gəliş, Urnayr dövründə dövlət dini olması və sonrakı konfessiyaların birgə mövcudluğu.",
       "Rusiyanın köçürmə siyasəti və neft sənayesinin yaratdığı immiqrasiya ilə.",
-      "Bibliya.",
-      "İsa Məsihin təlimi."
+      "Alban kilsəsinin apostol mənşəyini və alban abidələrinin özünəməxsus tarix-memarlıq kimliyini.",
+      "Eramızın ilk əsrləri: həvarilərin təbliği və xristianlığın Qafqaz Albaniyasında yayılması."
     ],
     "correctIndex": 0,
     "weight": 1,
@@ -2455,7 +2458,7 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Konfutsiçilik Çin sivilizasiyasının mənəvi-mədəni imicini formalaşdıran hansı təlimlərdən biridir?",
     "options": [
-      "Göy Tanrı inancı.",
+      "Müqəddəs dünya, Səma və əcdadlara ehtiramı, ayinləri özündə birləşdirməsi.",
       "Əcdadlara və onların ruhlarına ehtiram.",
       "Türk xalqları arasında ortaq mənəvi-mədəni bağlılığı.",
       "Çin sivilizasiyasının əsas dini-fəlsəfi ənənələrindəndir; digər başlıca ənənə daosizmdir."
@@ -2485,7 +2488,7 @@ window.QUESTIONS = [
     "options": [
       "Ritual natəmizliyin aradan qaldırılması və paklanma.",
       "Dövlət ideologiyası, əxlaqi tərbiyə və idarəçilik təlimi.",
-      "Hindistan yarımqitəsi.",
+      "Fəzilət, mənəvi qüvvə və Dao ilə uyğun davranış.",
       "Əməllərin nəticəsinin yenidən doğuluşlara təsir etməsi."
     ],
     "correctIndex": 1,
@@ -2498,9 +2501,9 @@ window.QUESTIONS = [
     "question": "Konfutsiçilik Çində “ju tzya” adı ilə tanınır. Bu ifadə nə deməkdir?",
     "options": [
       "Müdriklərin və alimlərin təlimi, alimlər məktəbi.",
-      "Daosizm.",
+      "Səma, əcdadlar, yer və Şan-di kultlarına.",
       "Dövlət ideologiyası, əxlaqi tərbiyə və idarəçilik təlimi.",
-      "Kong Fuzi."
+      "Lun Yu (“Söhbətlər və mülahizələr”)."
     ],
     "correctIndex": 0,
     "weight": 1,
@@ -2527,7 +2530,7 @@ window.QUESTIONS = [
     "options": [
       "Xristianlıq yəhudilikdən yaranıb və Əhdi-Ətiq kitab ənənəsini bölüşür.",
       "Yəhudilik Azərbaycana kənardan gələn ilk səmavi və monoteist din kimi təqdim olunur.",
-      "Lun Yu.",
+      "Lun Yu (“Söhbətlər və mülahizələr”).",
       "Dağ yəhudiləri, əşkinazi yəhudiləri və gürcü yəhudiləri."
     ],
     "correctIndex": 2,
@@ -2537,10 +2540,10 @@ window.QUESTIONS = [
   {
     "id": "multikulturalizm-182",
     "subject": "multiculturalism",
-    "question": "“Lun yuy” əsərinin mənası nədir?",
+    "question": "“Lun Yu” əsərinin mənası nədir?",
     "options": [
       "Ju tzya çin dilində alimlər məktəbi, Konfutsiçilik isə Konfutsinin latınlaşdırılmış adından yaranmış Avropa terminidir.",
-      "Söhbətlər və kəlamlar.",
+      "“Söhbətlər və mülahizələr.”",
       "Əxlaqi tərbiyə və ictimai harmoniyanı möhkəmləndirmək.",
       "Çinin iki mühüm ənənəvi dini-fəlsəfi təlimi olmalarını."
     ],
@@ -2597,8 +2600,8 @@ window.QUESTIONS = [
     "options": [
       "Müdriklərin və alimlərin təlimi, alimlər məktəbi.",
       "Səma, əcdadlar, yer və Şan-di kultlarına.",
-      "Kong Fuzi.",
-      "Lun Yu."
+      "Lun Yu (“Söhbətlər və mülahizələr”).",
+      "Mübarizlik, çeviklik, vüqar və azadlıq."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -2607,7 +2610,7 @@ window.QUESTIONS = [
   {
     "id": "multikulturalizm-187",
     "subject": "multiculturalism",
-    "question": "Konfutsinin şagirdlərinin hazırladığı “Lun yuy” əsasən hansı məzmun daşıyır?",
+    "question": "Konfutsinin şagirdlərinin hazırladığı “Lun Yu” əsasən hansı məzmun daşıyır?",
     "options": [
       "Konfutsinin şagirdlərinin topladığı söhbət, kəlam və əxlaqi-siyasi təlimlər.",
       "Buddizm və digər xarici təlimlərin gəlişi yerli kami inancını ayrıca fərqləndirməyə səbəb oldu.",
@@ -2638,7 +2641,7 @@ window.QUESTIONS = [
     "question": "Konfutsiçiliyin Çinlə yanaşı Koreya və Yaponiyada yayılması nəyi göstərir?",
     "options": [
       "Çinin iki mühüm ənənəvi dini-fəlsəfi təlimi olmalarını.",
-      "Dao De Cin.",
+      "Fəzilət, mənəvi qüvvə və Dao ilə uyğun davranış.",
       "Çin mənəvi ənənəsinin Koreya və Yaponiyaya da yayılmasını.",
       "Kainatın başlanğıcı, yolu və bütün varlığı nizamlayan təməl prinsip."
     ],
@@ -2653,7 +2656,7 @@ window.QUESTIONS = [
     "options": [
       "Mübarizlik, çeviklik, vüqar və azadlıq.",
       "Ju tzya çin dilində alimlər məktəbi, Konfutsiçilik isə Konfutsinin latınlaşdırılmış adından yaranmış Avropa terminidir.",
-      "Tövrat.",
+      "Buddizm və digər xarici təlimlərin gəlişi yerli kami inancını ayrıca fərqləndirməyə səbəb oldu.",
       "İnsanın mənəvi kamilliyinin mənşədən deyil, daxili keyfiyyət və əməllərdən asılı olduğunu."
     ],
     "correctIndex": 1,
@@ -2680,7 +2683,7 @@ window.QUESTIONS = [
     "question": "Konfutsiçilik və daosizmin Çin ənənəsində yanaşı göstərilməsi hansı məqamı vurğulayır?",
     "options": [
       "Rişilərə vəhy edilmiş, eşidilmiş müqəddəs mətnlər.",
-      "Göy Tanrı inancı.",
+      "Fəzilət, mənəvi qüvvə və Dao ilə uyğun davranış.",
       "Əcdadlara və onların ruhlarına ehtiram.",
       "Çinin iki mühüm ənənəvi dini-fəlsəfi təlimi olmalarını."
     ],
@@ -2710,7 +2713,7 @@ window.QUESTIONS = [
       "Yaponiyanın yerli kami inancı olması və vahid banisi, sərt dogması, ümumi müqəddəs kitabının olmaması.",
       "Kainatın başlanğıcı, yolu və bütün varlığı nizamlayan təməl prinsip.",
       "Ritual natəmizliyin aradan qaldırılması və paklanma.",
-      "Hindistan yarımqitəsi."
+      "Çinin iki mühüm ənənəvi dini-fəlsəfi təlimi olmalarını."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -2723,7 +2726,7 @@ window.QUESTIONS = [
     "options": [
       "Fəzilət, mənəvi qüvvə və Dao ilə uyğun davranış.",
       "Konfutsiçilik və daosizmlə yanaşı əsas ənənəvi Çin təlimlərindən biridir.",
-      "Daosizm.",
+      "Əcdadlara və onların ruhlarına ehtiram.",
       "Dövlət ideologiyası, əxlaqi tərbiyə və idarəçilik təlimi."
     ],
     "correctIndex": 0,
@@ -2822,7 +2825,7 @@ window.QUESTIONS = [
       "Dövlət ideologiyası, əxlaqi tərbiyə və idarəçilik təlimi.",
       "Əməllərin nəticəsinin yenidən doğuluşlara təsir etməsi.",
       "Müdriklərin və alimlərin təlimi, alimlər məktəbi.",
-      "Kong Fuzi."
+      "Fəzilət, mənəvi qüvvə və Dao ilə uyğun davranış."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -2835,7 +2838,7 @@ window.QUESTIONS = [
     "options": [
       "Brahma yaradır, Vişnu qoruyur, Şiva dağıdır və yeniləyir.",
       "Fəzilət, mənəvi qüvvə və Dao ilə uyğun davranış.",
-      "Yaponiya.",
+      "Rişilərə vəhy edilmiş, eşidilmiş müqəddəs mətnlər.",
       "Buddizm və digər xarici təlimlərin gəlişi yerli kami inancını ayrıca fərqləndirməyə səbəb oldu."
     ],
     "correctIndex": 0,
@@ -2948,7 +2951,7 @@ window.QUESTIONS = [
       "İnsanın mənəvi kamilliyinin mənşədən deyil, daxili keyfiyyət və əməllərdən asılı olduğunu.",
       "İsrail oğullarının Midiyaya sürgünü və Xosrov I-in Mesopotamiyadan Qafqaza köçürməsi.",
       "Konfutsiçilik və daosizmlə yanaşı əsas ənənəvi Çin təlimlərindən biridir.",
-      "Daosizm."
+      "Xristianlıq yəhudilikdən yaranıb və Əhdi-Ətiq kitab ənənəsini bölüşür."
     ],
     "correctIndex": 0,
     "weight": 1,
@@ -2960,7 +2963,7 @@ window.QUESTIONS = [
     "question": "Yəhudilik və xristianlıq müqəddəs kitab ənənəsi baxımından hansı əlaqəyə malikdir?",
     "options": [
       "Çinin iki mühüm ənənəvi dini-fəlsəfi təlimi olmalarını.",
-      "Dao De Cin.",
+      "Dağ yəhudiləri, əşkinazi yəhudiləri və gürcü yəhudiləri.",
       "Kainatın başlanğıcı, yolu və bütün varlığı nizamlayan təməl prinsip.",
       "Xristianlıq yəhudilikdən yaranıb və Əhdi-Ətiq kitab ənənəsini bölüşür."
     ],
@@ -2971,16 +2974,17 @@ window.QUESTIONS = [
   {
     "id": "multikulturalizm-213",
     "subject": "multiculturalism",
-    "question": "Yəhudiliyin Azərbaycana gəlmiş ilk səmavi din kimi təqdim olunmasının səbəbi nədir?",
+    "question": "Mühazirəyə görə Azərbaycana kənardan gələn ilk səmavi və monoteist din hansıdır?",
     "options": [
-      "Mübarizlik, çeviklik, vüqar və azadlıq.",
-      "Tövrat.",
-      "Yəhudilik Azərbaycana kənardan gələn ilk səmavi və monoteist din kimi təqdim olunur.",
-      "İnsanın mənəvi kamilliyinin mənşədən deyil, daxili keyfiyyət və əməllərdən asılı olduğunu."
+      "Xristianlıq — Qafqaz Albaniyasına həvarilərin təbliği ilə yayılmış səmavi din.",
+      "Zərdüştilik — Azərbaycanda yerli ənənələrlə bağlı qədim dini sistem.",
+      "Yəhudilik — Azərbaycana kənardan gələn ilk səmavi və monoteist din.",
+      "İslam — Azərbaycanda VII əsrdə ərəb fəthləri ilə yayılmış monoteist din."
     ],
     "correctIndex": 2,
     "weight": 1,
-    "source": "Mühazirə 4"
+    "source": "Mühazirə 4",
+    "note": "Mühazirə yerli inancların Azərbaycanda formalaşdığını və yəhudi icmalarının məskunlaşma tarixinin təxminən 2600 il əvvələ getdiyini qeyd edir."
   },
   {
     "id": "multikulturalizm-214",
@@ -3003,7 +3007,7 @@ window.QUESTIONS = [
     "options": [
       "İsrail oğullarının Midiyaya sürgünü və Xosrov I-in Mesopotamiyadan Qafqaza köçürməsi.",
       "Rişilərə vəhy edilmiş, eşidilmiş müqəddəs mətnlər.",
-      "Göy Tanrı inancı.",
+      "Xristianlıq yəhudilikdən yaranıb və Əhdi-Ətiq kitab ənənəsini bölüşür.",
       "Əcdadlara və onların ruhlarına ehtiram."
     ],
     "correctIndex": 0,
@@ -3043,7 +3047,7 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Sosiologiyada sekulyarlaşma nəyi ifadə edir?",
     "options": [
-      "Ümumdünya Ədalət Evi.",
+      "Elm, təhsil və dini savadlılığın artırılması.",
       "Cəmiyyətin və fərdlərin dinin təsirindən azadlaşması.",
       "13 iyul 1966-cı ildə Nyu-Yorkda.",
       "Ekstremizm ifrat ideyaları zorakı üsullarla həyata keçirməyə çalışır; hər radikal zorakı ekstremist deyil."
@@ -3059,8 +3063,8 @@ window.QUESTIONS = [
     "options": [
       "Elmi-texnoloji modernləşmə dini təsiri və dindarlığı zəiflədir, nəzəriyyəyə görə dinin yox olmasına gətirə bilər.",
       "Elm, təhsil və dini savadlılığın artırılması.",
-      "Saecularis — dünyəvi.",
-      "XVII əsrdə."
+      "Dini ekstremizmə qarşı mübarizə haqqında qanunvericilik, o cümlədən 2015-ci il qanunu.",
+      "Dünyəviləşməyə baxmayaraq insanın şəxsi dini inam və təcrübəsinin davam etməsi."
     ],
     "correctIndex": 0,
     "weight": 1,
@@ -3086,7 +3090,7 @@ window.QUESTIONS = [
     "question": "Dinin transformasiyası nəzəriyyəsinə görə müasir dövrdə nə baş verir?",
     "options": [
       "Dünyəviləşməyə baxmayaraq insanın şəxsi dini inam və təcrübəsinin davam etməsi.",
-      "20 avqust 1992-ci ildə.",
+      "Elm, təhsil və dini savadlılığın artırılması.",
       "Din yox olmur; dəyişərək yeni məzmun və formalar qazanır.",
       "Dini ekstremizmə qarşı mübarizə haqqında qanunvericilik, o cümlədən 2015-ci il qanunu."
     ],
@@ -3099,10 +3103,10 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Dinin fərdi müstəvidə əhəmiyyətini qoruması nəzəriyyəsi nəyi vurğulayır?",
     "options": [
-      "ABŞ-ın Pittsburq şəhərində.",
+      "Din yox olmur; dəyişərək yeni məzmun və formalar qazanır.",
       "Dünyəviləşməyə baxmayaraq insanın şəxsi dini inam və təcrübəsinin davam etməsi.",
-      "19 gün, martın 2-dən 20-dək.",
-      "Ümumdünya Ədalət Evi."
+      "Dövlətlə dini institutların ayrılması və dinin ictimai təsirinin zəifləməsi.",
+      "Cəmiyyətin və fərdlərin dinin təsirindən azadlaşması."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -3127,8 +3131,8 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Dini radikalizmlə mübarizədə hüquqi bazanın nümunəsi hansı qanundur?",
     "options": [
-      "Saecularis — dünyəvi.",
-      "XVII əsrdə.",
+      "Dövlətlə dini institutların ayrılması və dinin ictimai təsirinin zəifləməsi.",
+      "Dünyəviləşməyə baxmayaraq insanın şəxsi dini inam və təcrübəsinin davam etməsi.",
       "Cəmiyyətin və fərdlərin dinin təsirindən azadlaşması.",
       "Dini ekstremizmə qarşı mübarizə haqqında qanunvericilik, o cümlədən 2015-ci il qanunu."
     ],
@@ -3197,7 +3201,7 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Dini radikalizmlə dini ekstremizm arasındakı əsas fərq nədir?",
     "options": [
-      "XVII əsrdə.",
+      "Dini ekstremizmə qarşı mübarizə haqqında qanunvericilik, o cümlədən 2015-ci il qanunu.",
       "Cəmiyyətin və fərdlərin dinin təsirindən azadlaşması.",
       "Ekstremizm ifrat ideyaları zorakı üsullarla həyata keçirməyə çalışır; hər radikal zorakı ekstremist deyil.",
       "Elmi-texnoloji modernləşmə dini təsiri və dindarlığı zəiflədir, nəzəriyyəyə görə dinin yox olmasına gətirə bilər."
@@ -3435,7 +3439,7 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "İzolyasiya siyasəti inteqrasiyaya necə təsir edir?",
     "options": [
-      "Ayrılıq, ayrı yaşamaq.",
+      "Dövlətin əsas və ya çoxluq təşkil edən yerli etnosu.",
       "Qrupları təcrid edir və cəmiyyətə inteqrasiyanı çətinləşdirir.",
       "Qarşılıqlı hörmət, bərabərlik və açıq ünsiyyət.",
       "İkinci Dünya müharibəsindən sonrakı miqrasiya və dekolonizasiya."
@@ -3465,7 +3469,7 @@ window.QUESTIONS = [
     "options": [
       "İrqi ayrı-seçkilik və ağ azlığın siyasi üstünlüyü.",
       "Nelson Mandelanın rəhbərliyi altında.",
-      "Kanadada.",
+      "Azlıqlara öz mədəni dəyərlərini qorumaq imkanı və tolerant münasibət verir.",
       "Azlıqların kimliyini qorumaqla ümumi cəmiyyətdə bərabər iştirak və qarşılıqlı əlaqə yaradır."
     ],
     "correctIndex": 3,
@@ -3704,7 +3708,7 @@ window.QUESTIONS = [
       "Bərabərlik, insan hüquqları və irqçiliklə mübarizə.",
       "İmmiqrasiya və tarixən yaşayan milli azlıqlar.",
       "Etnik-mədəni müxtəlifliyin artmasına və onu tənzimləyən siyasətlərin yaranmasına.",
-      "Əridən qazan."
+      "Dil və mədəniyyətin xalqın kimliyi və dünyagörüşü üçün əsas olmasını."
     ],
     "correctIndex": 2,
     "weight": 1,
@@ -3727,7 +3731,7 @@ window.QUESTIONS = [
   {
     "id": "multikulturalizm-267",
     "subject": "multiculturalism",
-    "question": "Klassik liberalizm və kommuniteryanizm arasındakı əsas fərq nədir?",
+    "question": "Klassik liberalizm və kommunitarianizm arasındakı əsas fərq nədir?",
     "options": [
       "Liberalizm fərdi hüquq və azadlıqları, kommunitarianizm isə qrup və kollektiv dəyərləri önə çəkir.",
       "İmmiqrantlara əsasən polietnik hüquqlar, yerli milli azlıqlara isə özünüidarə və ərazi hüquqları verilə bilər.",
@@ -3744,7 +3748,7 @@ window.QUESTIONS = [
     "question": "Herderin dilə verdiyi əhəmiyyət multikulturalizmin hansı ideyasını dəstəkləyir?",
     "options": [
       "İmmiqrasiya etnik-mədəni müxtəlifliyi artıraraq tanınma və inteqrasiya siyasətinə ehtiyac yaratmışdır.",
-      "Şarl Monteskyu.",
+      "Bərabərlik, insan hüquqları və irqçiliklə mübarizə.",
       "İmmiqrantlara əsasən polietnik hüquqlar, yerli milli azlıqlara isə özünüidarə və ərazi hüquqları verilə bilər.",
       "Dil və mədəniyyətin xalqın kimliyi və dünyagörüşü üçün əsas olmasını."
     ],
@@ -3799,7 +3803,7 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "“Əridən qazan” konsepsiyası multikulturalizmdən hansı cəhətinə görə fərqlənir?",
     "options": [
-      "ABŞ.",
+      "Bərabərlik, insan hüquqları və irqçiliklə mübarizə.",
       "Liberalizm fərdi hüquq və azadlıqları, kommunitarianizm isə qrup və kollektiv dəyərləri önə çəkir.",
       "Dil və mədəniyyətin xalqın kimliyi və dünyagörüşü üçün əsas olmasını.",
       "Əridən qazan fərqli mədəniyyətləri vahid dominant milli kimliyə qovuşdurur."
@@ -3813,10 +3817,10 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Qərb ölkələrində multikulturalizm siyasətinin tənqidinin səbəblərindən biri nədir?",
     "options": [
-      "Multikultural vətəndaşlıq.",
+      "İnsan mənalı seçim edə bilməsi üçün sabit mədəni kontekstə və kimliyə ehtiyac duyur.",
       "Etnik-mədəni müxtəlifliyin artmasına və onu tənzimləyən siyasətlərin yaranmasına.",
       "İnteqrasiyanın zəifləməsi, paralel icmaların yaranması və ümumi ictimai həmrəyliyin çətinləşməsi.",
-      "ABŞ."
+      "Əridən qazan fərqli mədəniyyətləri vahid dominant milli kimliyə qovuşdurur."
     ],
     "correctIndex": 2,
     "weight": 1,
@@ -3829,8 +3833,8 @@ window.QUESTIONS = [
     "options": [
       "İmmiqrasiya və tarixən yaşayan milli azlıqlar.",
       "Ticarət, tərcümə və elmi-mədəni təmaslar vasitəsilə qarşılıqlı bilik mübadiləsi yaratmışdır.",
-      "Əridən qazan.",
-      "Multikultural vətəndaşlıq."
+      "Əridən qazan fərqli mədəniyyətləri vahid dominant milli kimliyə qovuşdurur.",
+      "Dil və mədəniyyətin xalqın kimliyi və dünyagörüşü üçün əsas olmasını."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -3870,7 +3874,7 @@ window.QUESTIONS = [
     "question": "İmmiqrantlar üçün multikultural vətəndaşlıq yerli xalqların statusundan hansı cəhətə görə fərqləndirilir?",
     "options": [
       "İmmiqrasiya etnik-mədəni müxtəlifliyi artıraraq tanınma və inteqrasiya siyasətinə ehtiyac yaratmışdır.",
-      "Şarl Monteskyu.",
+      "Mədəni və coğrafi şəraitin qanunlara təsirini nəzərə alan müqayisəli, kontekstual yanaşma.",
       "İmmiqrantlara əsasən polietnik hüquqlar, yerli milli azlıqlara isə özünüidarə və ərazi hüquqları verilə bilər.",
       "İmmiqrasiyanın dövlət tərəfindən seçilib idarə olunması və mədəni müxtəlifliyin tanınması."
     ],
@@ -3898,8 +3902,8 @@ window.QUESTIONS = [
     "question": "Azərbaycan multikulturalizminin obyektiv səbəblərinə hansı amillər daxildir?",
     "options": [
       "Tarixi müxtəliflik və Avropa ilə Asiyanın kəsişməsində yerləşən coğrafi mövqe.",
-      "2 mart 1992-ci ildə.",
-      "17 yanvar 2001-ci ildə.",
+      "Mədəniyyətlər və sivilizasiyalar arasında dialoqu inkişaf etdirmək.",
+      "Avropa və İslam dünyası arasında dialoq və əməkdaşlıq.",
       "1992-ci ildə; həmin vaxt ATƏM adlanırdı."
     ],
     "correctIndex": 0,
@@ -3913,7 +3917,7 @@ window.QUESTIONS = [
     "options": [
       "Mədəniyyətlərarası dialoqun iştirakçıları və elçiləri olmaq; Sənətçilər dialoq naminə.",
       "Multikulturalizmin həm dövlət siyasəti, həm də xalqın həyat tərzi olması.",
-      "UNESCO, BMT Sivilizasiyalar Alyansı, Avropa Şurası, İSESKO və BMT Dünya Turizm Təşkilatı.",
+      "UNESCO, BMT Sivilizasiyalar Alyansı, Avropa Şurası, ICESCO (əvvəlki İSESKO) və BMT Dünya Turizm Təşkilatı.",
       "Heydər Əliyev."
     ],
     "correctIndex": 3,
@@ -3925,7 +3929,7 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Yeni tarixi şəraitdə multikulturalizm siyasətini kim həyata keçirir?",
     "options": [
-      "ADR parlamentində milli azlıqların təmsil olunması və onlara siyasi hüquqlar verilməsi.",
+      "AXC parlamentində milli azlıqların təmsil olunması və onlara siyasi hüquqlar verilməsi.",
       "1810-cu ildə Rusiya imperiyasının qərb quberniyalarından, 1864-cü ildə Gürcüstandan.",
       "İlham Əliyev.",
       "Mədəniyyətlərarası dialoq, qarşılıqlı anlaşma, sülh və əməkdaşlığın təşviqi."
@@ -3954,7 +3958,7 @@ window.QUESTIONS = [
     "question": "Azərbaycan multikulturalizminin subyektiv səbəbləri dedikdə kimlər nəzərdə tutulur?",
     "options": [
       "Ölkəni idarə edən dövlət xadimləri və Azərbaycan xalqı.",
-      "İlham Əliyev.",
+      "1992-ci ildə; həmin vaxt ATƏM adlanırdı.",
       "Şərq-Qərb və Şimal-Cənub yollarının kəsişməsində, mədəniyyətlərarası körpü mövqeyi.",
       "Çoxmillətli, çoxkonfessiyalı və parlamentində müxtəlif icmaların təmsil olunduğu demokratik şəhər."
     ],
@@ -3967,7 +3971,7 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Azərbaycan Xalq Cümhuriyyəti dövründə Bakı necə xarakterizə olunur?",
     "options": [
-      "17 yanvar 2001-ci ildə.",
+      "Heydər Əliyev dövlət siyasətinin əsasını qoyub, İlham Əliyev onu davam etdirir.",
       "1992-ci ildə; həmin vaxt ATƏM adlanırdı.",
       "Tarixi müxtəliflik və Avropa ilə Asiyanın kəsişməsində yerləşən coğrafi mövqe.",
       "Çoxmillətli, çoxkonfessiyalı və parlamentində müxtəlif icmaların təmsil olunduğu demokratik şəhər."
@@ -3982,7 +3986,7 @@ window.QUESTIONS = [
     "question": "Azərbaycan multikulturalizminin formalaşmasında tarixi faktorun rolu nədir?",
     "options": [
       "Multikulturalizmin həm dövlət siyasəti, həm də xalqın həyat tərzi olması.",
-      "UNESCO, BMT Sivilizasiyalar Alyansı, Avropa Şurası, İSESKO və BMT Dünya Turizm Təşkilatı.",
+      "UNESCO, BMT Sivilizasiyalar Alyansı, Avropa Şurası, ICESCO (əvvəlki İSESKO) və BMT Dünya Turizm Təşkilatı.",
       "Əsrlər boyu müxtəlif xalqların və dinlərin yanaşı yaşaması tolerantlıq ənənəsi yaradıb.",
       "2010-cu ildə BMT-də elan edilməsi və 2011-ci ildə Ümumdünya Mədəniyyətlərarası Dialoq Forumunun başlanması."
     ],
@@ -4040,7 +4044,7 @@ window.QUESTIONS = [
       "1992-ci ildə; həmin vaxt ATƏM adlanırdı.",
       "Tarixi müxtəliflik və Avropa ilə Asiyanın kəsişməsində yerləşən coğrafi mövqe.",
       "Heydər Əliyev dövlət siyasətinin əsasını qoyub, İlham Əliyev onu davam etdirir.",
-      "Heydər Əliyev."
+      "Mədəniyyətlər və sivilizasiyalar arasında dialoqu inkişaf etdirmək."
     ],
     "correctIndex": 2,
     "weight": 1,
@@ -4051,10 +4055,10 @@ window.QUESTIONS = [
     "subject": "multiculturalism",
     "question": "Azərbaycan Xalq Cümhuriyyəti dövrünün multikultural təcrübəsini hansı fakt təsdiqləyir?",
     "options": [
-      "UNESCO, BMT Sivilizasiyalar Alyansı, Avropa Şurası, İSESKO və BMT Dünya Turizm Təşkilatı.",
-      "ADR parlamentində milli azlıqların təmsil olunması və onlara siyasi hüquqlar verilməsi.",
+      "UNESCO, BMT Sivilizasiyalar Alyansı, Avropa Şurası, ICESCO (əvvəlki İSESKO) və BMT Dünya Turizm Təşkilatı.",
+      "AXC parlamentində milli azlıqların təmsil olunması və onlara siyasi hüquqlar verilməsi.",
       "2010-cu ildə BMT-də elan edilməsi və 2011-ci ildə Ümumdünya Mədəniyyətlərarası Dialoq Forumunun başlanması.",
-      "2 mart 1992-ci ildə."
+      "Multikulturalizmin həm dövlət siyasəti, həm də xalqın həyat tərzi olması."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -4091,7 +4095,7 @@ window.QUESTIONS = [
   {
     "id": "multikulturalizm-293",
     "subject": "multiculturalism",
-    "question": "Azərbaycan multikulturalizminin Qərb ölkələrindən fərqli davamlılığını  hansı amillərlə izah edilir?",
+    "question": "Azərbaycan multikulturalizminin Qərb ölkələrindən fərqli davamlılığı hansı amillərlə izah olunur?",
     "options": [
       "Ölkəni idarə edən dövlət xadimləri və Azərbaycan xalqı.",
       "Çoxmillətli, çoxkonfessiyalı və parlamentində müxtəlif icmaların təmsil olunduğu demokratik şəhər.",
@@ -4109,8 +4113,8 @@ window.QUESTIONS = [
     "options": [
       "Tarixi müxtəliflik və Avropa ilə Asiyanın kəsişməsində yerləşən coğrafi mövqe.",
       "Mədəniyyətlərarası dialoqun iştirakçıları və elçiləri olmaq; Sənətçilər dialoq naminə.",
-      "Heydər Əliyev.",
-      "İlham Əliyev."
+      "Multikulturalizmin həm dövlət siyasəti, həm də xalqın həyat tərzi olması.",
+      "Tarixi birgəyaşayış ənənəsi, xalqın tolerantlığı və davamlı dövlət siyasəti."
     ],
     "correctIndex": 1,
     "weight": 1,
@@ -4123,8 +4127,8 @@ window.QUESTIONS = [
     "options": [
       "Multikulturalizmin həm dövlət siyasəti, həm də xalqın həyat tərzi olması.",
       "2010-cu ildə BMT-də elan edilməsi və 2011-ci ildə Ümumdünya Mədəniyyətlərarası Dialoq Forumunun başlanması.",
-      "2 mart 1992-ci ildə.",
-      "17 yanvar 2001-ci ildə."
+      "Avropa və İslam dünyası arasında dialoq və əməkdaşlıq.",
+      "Ölkəni idarə edən dövlət xadimləri və Azərbaycan xalqı."
     ],
     "correctIndex": 0,
     "weight": 1,
@@ -4138,11 +4142,12 @@ window.QUESTIONS = [
       "Mədəniyyətlərarası dialoq, qarşılıqlı anlaşma, sülh və əməkdaşlığın təşviqi.",
       "Tarixi birgəyaşayış ənənəsi, xalqın tolerantlığı və davamlı dövlət siyasəti.",
       "Mədəniyyətlərarası dialoqun iştirakçıları və elçiləri olmaq; Sənətçilər dialoq naminə.",
-      "UNESCO, BMT Sivilizasiyalar Alyansı, Avropa Şurası, İSESKO və BMT Dünya Turizm Təşkilatı."
+      "UNESCO, BMT Sivilizasiyalar Alyansı, Avropa Şurası, ICESCO (əvvəlki İSESKO) və BMT Dünya Turizm Təşkilatı."
     ],
     "correctIndex": 3,
     "weight": 1,
-    "source": "Mühazirə 8"
+    "source": "Mühazirə 8",
+    "note": "Mühazirədəki mənbələrdə İSESKO adı işlənir; təşkilatın müasir adı ICESCO-dur."
   },
   {
     "id": "multikulturalizm-297",
@@ -4152,7 +4157,7 @@ window.QUESTIONS = [
       "Mədəni, dini və linqvistik müxtəlifliyi qorumaq, Azərbaycan modelini araşdırmaq və təşviq etmək.",
       "Heydər Əliyev dövlət siyasətinin əsasını qoyub, İlham Əliyev onu davam etdirir.",
       "2010-cu ildə BMT-də elan edilməsi və 2011-ci ildə Ümumdünya Mədəniyyətlərarası Dialoq Forumunun başlanması.",
-      "ADR parlamentində milli azlıqların təmsil olunması və onlara siyasi hüquqlar verilməsi."
+      "AXC parlamentində milli azlıqların təmsil olunması və onlara siyasi hüquqlar verilməsi."
     ],
     "correctIndex": 2,
     "weight": 1,
@@ -4233,14 +4238,14 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Aşağıdakı hadisələrdən hansı xronoloji ardıcıllıqla düzgün yerləşdirilib?",
     "options": [
-      "1936-cı il İspaniya müharibəsi – 1937-ci il Şanxay – 1939-cu il Cenevrə münaqişələri",
+      "1931-ci ildə Parisdə “Geneva Zones” Assosiasiyasının yaradılması – 1936-cı il İspaniya vətəndaş müharibəsi – 1937-ci il Şanxay münaqişəsi. Qeyd: rəsmi tarixdə “1939-cu il Cenevrə münaqişələri” ifadəsi yoxdur.",
       "1931-ci il – 1935-ci il – 1939-cu il",
       "1937-ci il – 1936-cı il – 1949-cu il",
       "1949-cu il – 1951-ci il – 1957-ci il"
     ],
     "correctIndex": 0,
     "weight": 1,
-    "source": "Yoxlama tələb olunur"
+    "source": "ICDO tarixçəsi. Qeyd: “1939-cu il Cenevrə münaqişələri” ifadəsi rəsmi tarixlə təsdiqlənmir."
   },
   {
     "id": "mulki-mudafie-004",
@@ -4282,7 +4287,7 @@ window.QUESTIONS = [
     ],
     "correctIndex": 0,
     "weight": 1,
-    "source": "ICDO tarixçəsi"
+    "source": "ICDO tarixçəsi: Berlin, 21–23 iyun 1954"
   },
   {
     "id": "mulki-mudafie-007",
@@ -4439,20 +4444,6 @@ window.QUESTIONS = [
     "source": "ICDO, 2022"
   },
   {
-    "id": "mulki-mudafie-018",
-    "subject": "civil-defense",
-    "question": "Beynəlxalq Mülki Müdafiə Təşkilatının nizamnaməsi BMT katibliyində nə vaxt qeydə alınmışdır?",
-    "options": [
-      "1975-ci ildə",
-      "1 may 1972-ci ildə",
-      "30 aprel 1992-ci ildə",
-      "12 iyun 1994-cü ildə"
-    ],
-    "correctIndex": 0,
-    "weight": 1,
-    "source": "ICDO tarixçəsi"
-  },
-  {
     "id": "mulki-mudafie-019",
     "subject": "civil-defense",
     "question": "Ümumdünya Mülki Müdafiə Günü hər il hansı tarixdə qeyd olunur?",
@@ -4497,7 +4488,7 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-022",
     "subject": "civil-defense",
-    "question": "Mülki müdafiə anlayışı nəyı əhatə edir?",
+    "question": "Mülki müdafiə anlayışı nəyi əhatə edir?",
     "options": [
       "Təhlükəsizliyin, sağlamlığın və ətraf mühitin qorunması ilə bağlı tədbirlər kompleksini",
       "Yalnız müharibə dövründə mühafizəni",
@@ -4609,12 +4600,12 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-030",
     "subject": "civil-defense",
-    "question": "Azərbaycan Respublikasının Mülki Müdafiə zonalarından biri hansıdır?",
+    "question": "Azərbaycan Respublikasında mülki müdafiə tədbirləri hansı vahidlər üzrə təşkil olunur?",
     "options": [
-      "Zonalara, şəhər qruplarına və obyektlərə bölünmə",
-      "Yalnız inzibati rayonlara bölünmə",
-      "Yalnız hərbi qarnizonlara bölünmə",
-      "Yalnız kənd yerlərinə bölünmə"
+      "Zonalar, şəhər qrupları və obyektlər üzrə",
+      "Yalnız inzibati rayonlar üzrə",
+      "Yalnız hərbi qarnizonlar üzrə",
+      "Yalnız kənd yaşayış məntəqələri üzrə"
     ],
     "correctIndex": 0,
     "weight": 1,
@@ -4625,7 +4616,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Mülki Müdafiə qərargahlarının əsas idarəetmə orqanı kimi başlıca funksiyası hansıdır?",
     "options": [
-      "Mülki müdafiə üzrə fəaliyyətin planlaşdırılması və təşkilatı",
+      "Mülki müdafiə tədbirlərinin planlaşdırılması və təşkilini təmin etmək",
       "Yalnız təhsil müəssisələrinə rəhbərlik",
       "Yalnız xəstəxana xidməti",
       "Yalnız yol nəzarəti"
@@ -4723,7 +4714,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Münaqişəsiz fövqəladə hadisələr hansı növləri özündə birləşdirir?",
     "options": [
-      "Təbii, texnogen, ekoloji və sosial-siyasi fövqəladə hallar",
+      "Təbii, texnogen və ekoloji xarakterli fövqəladə hallar",
       "Yalnız hərbi və sosial hallar",
       "Yalnız texniki və tibbi hallar",
       "Yalnız meteoroloji və geoloji hallar"
@@ -5239,7 +5230,7 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-075",
     "subject": "civil-defense",
-    "question": "Azərbaycan Respublikasında Mülki Müdafiə işinə  bilavasitə rəhbərliyi kim həyata keçirir?",
+    "question": "Azərbaycan Respublikasında mülki müdafiə işinə bilavasitə kim rəhbərlik edir?",
     "options": [
       "Azərbaycan Respublikasının Prezidenti",
       "Respublikanın Baş naziri",
@@ -5248,7 +5239,7 @@ window.QUESTIONS = [
     ],
     "correctIndex": 0,
     "weight": 1,
-    "source": "Dərslik, səh. Səhifə 106"
+    "source": "Dərslik, səh. 106"
   },
   {
     "id": "mulki-mudafie-076",
@@ -5269,14 +5260,14 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Epizootiyalar zamanı kənd təsərrüfatı heyvanlarının hansı xəstəliklərə tutulma ehtimalı var?",
     "options": [
-      "Bruselyoz, qarayaqa, təng, qızılca və digər epizootik xəstəliklər",
+      "Qarayara, dabaq və brusellyoz kimi heyvanların yoluxucu xəstəlikləri",
       "Yalnız qrip və soyuqlama",
       "Yalnız diabet və ürək xəstəlikləri",
       "Yalnız səbəb olmayan infeksiyalar"
     ],
     "correctIndex": 0,
     "weight": 1,
-    "source": "Dərslik, səh. Səhifə 1407"
+    "source": "Dərslik, səh. 140"
   },
   {
     "id": "mulki-mudafie-078",
@@ -5433,34 +5424,6 @@ window.QUESTIONS = [
     "source": "Dərslik, səh. Səhifə 89"
   },
   {
-    "id": "mulki-mudafie-089",
-    "subject": "civil-defense",
-    "question": "Bina və qurğuların dağılması hansı xarakterli fövqəladə hallara aiddir?",
-    "options": [
-      "Texnogen xarakterli fövqəladə hallara",
-      "Təbii geoloji hallara",
-      "Ekoloji hallara",
-      "Sosial-siyasi hallara"
-    ],
-    "correctIndex": 0,
-    "weight": 1,
-    "source": "Dərslik, səh. Səhifə 13"
-  },
-  {
-    "id": "mulki-mudafie-090",
-    "subject": "civil-defense",
-    "question": "Bəndlərin yarılması hansı xarakterli fövqəladə hallara aiddir?",
-    "options": [
-      "Hidrodinamik fövqəladə hallara",
-      "Meteoroloji hallara",
-      "Geofiziki hallara",
-      "Ekoloji hallara"
-    ],
-    "correctIndex": 0,
-    "weight": 1,
-    "source": "Dərslik, səh. Səhifə 13"
-  },
-  {
     "id": "mulki-mudafie-091",
     "subject": "civil-defense",
     "question": "Mülki Müdafiədə idarəetmə fəaliyyətinə qoyulan əsas tələblər nədir?",
@@ -5563,7 +5526,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Zərbə dalğasının izafi təzyiqi anlayışının düzgün elmi izahı hansı variantda verilmişdir?",
     "options": [
-      "Normal atmosfer təzyiqi ilə zərbə dalğasından əvvəlki maksimum atmosfer təzyiqi arasındakı fərq",
+      "Zərbə dalğasının yaratdığı maksimum atmosfer təzyiqi ilə normal atmosfer təzyiqi arasındakı fərq",
       "Yalnız havanın istilik artımı",
       "Yalnız radiasiya dozası",
       "Yalnız külək sürətinin artması"
@@ -5729,9 +5692,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-110",
     "subject": "civil-defense",
-    "question": "Elektromaqnit impulsu nəyə məhvedici təsir göstərir və ondan mühafizə vasitəsi kimi nə istifadə edilir?",
+    "question": "Elektromaqnit impulsu hansı qurğu və xətlərə zərər verir, ondan necə qorunmaq olar?",
     "options": [
-      "Elektron və əlaqə qurğularına, elektrik xətlərinə və antenalara: avtomatik qoruyucu qurğularla mühafizə edilir",
+      "Elektron cihazlara, rabitə və elektrik xətlərinə, antenalara; avtomatik qoruyucu qurğularla mühafizə edilir",
       "Yalnız suya; su filtrləri ilə",
       "Yalnız sağlamlıq sisteminə; tibbi çantalarla",
       "Yalnız meşə örtüyünə; yanğınsöndürənlə"
@@ -5846,7 +5809,7 @@ window.QUESTIONS = [
       "Zarin və Zoman; yalnız su içmə",
       "Fosgen və sianid; yalnız isti paltara sarınma",
       "İprit və lyuizit; dərhal yorğanla örtünmə",
-      "Adamsit və CS; təmasda təmiz hava, havanın dəyişdirilməsi və qaz maskası, zəruri hallarda dekontaminasiya"
+      "Adamsit və CS; təsirdən uzaqlaşıb təmiz havaya çıxmaq, əleyhqazdan istifadə etmək və zəruri hallarda tibbi yardım almaq"
     ],
     "correctIndex": 3,
     "weight": 1,
@@ -5984,7 +5947,7 @@ window.QUESTIONS = [
     "question": "Endotoksinlər və ekzotoksinlər arasındakı əsas fərq hansı xüsusiyyətlə müəyyən olunur?",
     "options": [
       "Aralarında fərq yoxdur",
-      "Endotoksinlər mikroblar məhv olduqdan sonra sərbəst buraxılır; ekzotoksinlər mikrobların sağlığında ifraz olunur",
+      "Endotoksinlər əsasən bakteriya parçalandıqda ayrılır; ekzotoksinlər isə bakteriyalar tərəfindən həyat fəaliyyəti zamanı ifraz olunur",
       "Endotoksinlər yalnız zədələnmiş dəri, ekzotoksinlər yalnız su ilə çıxır",
       "Endotoksinlər yalnız təbii, ekzotoksinlər yalnız süni maddədir"
     ],
@@ -6014,7 +5977,7 @@ window.QUESTIONS = [
       "Dezinseksiya",
       "Deratizasiya",
       "Dekontaminasiya",
-      "Patogen mikrobların və toksinlərin məhvı — dezinfeksiya"
+      "Xəstəlik törədən mikrobların və onların toksinlərinin məhv edilməsi — dezinfeksiya"
     ],
     "correctIndex": 3,
     "weight": 1,
@@ -6027,7 +5990,7 @@ window.QUESTIONS = [
     "options": [
       "Hər ikisi deratizasiya",
       "Həşəratlar sterilizasiya, gəmiricilər sanitasiya",
-      "Həşəratların məhvı dezinseksiya, gəmiricilərin məhvı deratizasiya",
+      "Həşəratların məhv edilməsi dezinseksiya, gəmiricilərin məhv edilməsi deratizasiya adlanır",
       "Hər ikisi dezinfeksiya"
     ],
     "correctIndex": 2,
@@ -6195,7 +6158,7 @@ window.QUESTIONS = [
     "options": [
       "Yalnız görünən işıq effekti verir",
       "Yalnız temperaturu yüksəldir",
-      "Toksik, qəflətən təsir edən, materiallara nüfuz edən, bulud/aerozol şəklində yayılan və uzun/ qısa dayanıqlı ola bilən zəhərləndirici xüsusiyyətlər",
+      "Zəhərləyici təsir göstərir, aerozol və ya buxar şəklində yayıla, səthləri çirkləndirə və müxtəlif müddət davamlı qala bilər",
       "Yalnız mexaniki dağıntı yaradır"
     ],
     "correctIndex": 2,
@@ -6221,7 +6184,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Fosgen ilk dəfə neçənci ildə və kim tərəfindən alınmışdır, yunanca tərcüməsi nə deməkdir?",
     "options": [
-      "1812-ci ildə ingilis alimi Davi tərəfindən alınmışdır; yunanca “işıqda doğulmuş” deməkdir",
+      "1812-ci ildə ingilis kimyaçısı Humphry Davy tərəfindən alınmışdır; adı yunanca “işıqda yaranan” mənasını verir",
       "1812-ci ildə və “uçan meşə” deməkdir",
       "1918-ci ildə və “yaşıl kristal” deməkdir",
       "1848-ci ildə və “qızıl alma” deməkdir"
@@ -6229,20 +6192,6 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "weight": 1,
     "source": "İ.S. Süleymanova/Ələkbərli 2021, səh. 62"
-  },
-  {
-    "id": "mulki-mudafie-146",
-    "subject": "civil-defense",
-    "question": "Kimyəvi silahların əsas xüsusiyyətləri hansıdır?",
-    "options": [
-      "Yalnız səslə yayılan şok effekti",
-      "Yalnız mexaniki zərbə",
-      "Yalnız isti hava axını",
-      "İnsanlara, heyvanlara və bitkilərə zərərli təsir, aerozol/buxar yayıldığı və toxunduğu səthlərdə uzun müddət qala bilən zəhərlər"
-    ],
-    "correctIndex": 3,
-    "weight": 1,
-    "source": "İ.S. Süleymanova/Ələkbərli 2021, səh. 57-68"
   },
   {
     "id": "mulki-mudafie-147",
@@ -6966,7 +6915,7 @@ window.QUESTIONS = [
       "Yalnız test sıxması",
       "Yalnız avtomobil yarışları",
       "Yalnız televiziya reklamı",
-      "Müşahidə, yerə baxış, zərərçəkənlərin axtarışı, plan/sxemlərin öyrənilməsi və şahidlərlə sorğu"
+      "Müşahidə və əraziyə baxış, zərərçəkənlərin axtarışı, xəritə və sxemlərin öyrənilməsi, şahidlərdən məlumat alınması"
     ],
     "correctIndex": 3,
     "weight": 1,
@@ -7061,7 +7010,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Çoxlu yaralılara eyni zamanda ilk tibbi yardım göstərmək tələb olunarsa, yardım birinci növbədə kimlərə göstərilməlidir?",
     "options": [
-      "Həyatı bilavasitə təhlükə altında olan ağır yaralılara əvvəlcədən, sonra digər yaralılarada yardım göstərmək",
+      "Həyatı bilavasitə təhlükədə olanlara əvvəlcə yardım göstərmək, sonra digər zərərçəkənləri vəziyyətinə görə çeşidləmək",
       "Yalnız yüngül yaralılar əvvəlcə",
       "Yalnız özünü yaxşı hiss edənlər əvvəlcə",
       "Yalnız ən yaşlılar əvvəlcə"
@@ -7089,7 +7038,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Xarici arterial qanaxmanı müvəqqəti dayandırmağın əsas üsulları hansılardır?",
     "options": [
-      "Güclü həyat təhlükəli arterial qanaxmada bilavasitə davamlı bası, ucuq təzyiq sarğısı; zəruri hallarda və uyğun təlimdən sonra turna ilə basın azaldılması",
+      "Yaraya birbaşa davamlı təzyiq; uyğun hallarda tamponada və ya hemostatik sarğı; həyati təhlükəli ətraf qanaxmasında turna qoymaq",
       "Yalnız yaralı ətrafı qaldırmaq",
       "Yalnız yara üzərində isti kompres",
       "Yalnız damarı əl ilə sıxmaqla kifayətlənmək"
@@ -7115,9 +7064,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-209",
     "subject": "civil-defense",
-    "question": "Ətrafların turna qoyulmuş yerdən aşağı hissəsi ölgünləşməsin deyə, 2 saatdan sonra hansı tədbir görülür?",
+    "question": "Turna qoyulduqdan iki saat sonra qan dövranını bərpa etmək üçün onu boşaltmaq lazımdırmı?",
     "options": [
-      "Turnanı cəhdən çıxarmamaq, azad etməmək; təhlükəli kanaxma olaraq təcili tibbi yardım çağırmaq",
+      "Xeyr. Turnanı boşaltmamaq və çıxarmamaq; qoyulma vaxtını qeyd edib təcili tibbi yardım çağırmaq. Qeyd: bəzi köhnə dərsliklərdə boşaltma tövsiyəsi müasir ilk yardım qaydalarına uyğun deyil.",
       "Turnanı hər 2 saatdan bir dəyişmək",
       "Turnanı 10-15 dəqiqə azad edib yenidən bağlamaq",
       "Turnanı dərhal çıxarmaq və yaraya basmaq"
@@ -7129,9 +7078,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-210",
     "subject": "civil-defense",
-    "question": "Yaralıya cərrahiyyə yardımı göstərilənədək boşaldılmış turna yenidən qoyulduqdan sonra hansı fasilələrlə boşaldılır?",
+    "question": "Turna cərrahi yardım göstərilənədək hansı fasilələrlə boşaldılmalıdır?",
     "options": [
-      "Cərrahi yardım gələnədək dövrü azad etməmək; turnanın vaxtı və vəziyyəti qeydə alınmalı və yalnız tibbi mütəxəssis çıxarmalıdır",
+      "Heç bir fasilə ilə boşaldılmamalıdır; qoyulma vaxtı qeyd edilir və turnanı tibbi mütəxəssis çıxarır. Qeyd: köhnə dərsliklərdəki dövri boşaltma tövsiyəsi müasir ilk yardım qaydalarına uyğun deyil.",
       "Hər 30-40 dəqiqədən bir azad etmək",
       "Hər saat 10-15 dəqiqə açmaq",
       "Qanaxma dayanana qədər turnanı azad etmək"
@@ -7159,7 +7108,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Venoz və ya kapilyar qanaxmalar zamanı yaraya qoyulan sıxıcı sarğı necə hazırlanır?",
     "options": [
-      "Yara üzərinə təmiz və steril sarğı qoyub bilavasitə davamlı bası tətbiq etmək; qan damcılansa əlavə sarğı qoymaq, sızan sarğı götürməmək",
+      "Yaranın üzərinə təmiz sarğı qoyub davamlı təzyiq etmək; qan keçərsə əvvəlki sarğını götürmədən üstünə yenisini əlavə etmək",
       "Yaraya isti duzlu su tökmək",
       "Yalnız quru parça bağlamaq",
       "Sarğı üzərinə ağır əşya qoymaq"
@@ -7187,7 +7136,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Qapalı zədələnmələrə aşağıdakılardan hansılar aiddir?",
     "options": [
-      "Dəri bütövlüyü korunub daxili toxuma, sümük, orqan və ya oynaq zədələri",
+      "Dərinin bütövlüyü qorunmaqla daxili toxuma, sümük, orqan və ya oynağın zədələnməsi",
       "Yalnız açıq və görünən yaralar",
       "Yalnız yanıqlar",
       "Yalnız yoluxucu xəstəliklər"
@@ -7241,9 +7190,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-218",
     "subject": "civil-defense",
-    "question": "Əzilmə zamanı yaralıya çay sodası qatılmış su içirtməyin əsas tibbi məqsədi nədir?",
+    "question": "Əzilmə zamanı zərərçəkənə çay sodalı su içirtmək sübutlu ilk yardım üsuludurmu?",
     "options": [
-      "Sodalı su müntəzəm evdə ilk yardım deyil; açıq ağrı və qan təzyiqi riskində dərman vermək və artıq maye vermək təhlükəlidir",
+      "Xeyr. Sodalı su standart ilk yardım üsulu deyil; onu içirtməyin və təcili tibbi yardım çağırın",
       "Qanaxmanı dayandırmaq",
       "Qanın oksigenini artırmaq",
       "Dərhal sınığı düzəltmək"
@@ -7381,9 +7330,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-228",
     "subject": "civil-defense",
-    "question": "Şok vəziyyətində olan yaralıya qarnını dəlib keçən yara yoxdursa nə verilməlidir?",
+    "question": "Şok vəziyyətində olan zərərçəkənə ağızdan su, qida və ya dərman vermək olarmı?",
     "options": [
-      "Sıx yaranma şoku hallarında ağızdan içki verməmək, yalançı nəfəsdir; təcili tibbi yardım çağırmaq",
+      "Xeyr. Ağızdan heç nə verməyin; təcili tibbi yardım çağırın, zərərçəkəni uzadıb isti saxlayın və nəfəsini izləyin",
       "Çoxlu su içirmək",
       "Alkoqol vermək",
       "Qatı şirin süd vermək"
@@ -7411,7 +7360,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Yanıq yerində nə etmək olmaz?",
     "options": [
-      "Yanıq üzərində buz, yağ/məlhəm, toxum və parça istifadə etməmək; qınanmış geyimi və əşyaları cəld çıxarmaq, təhlükədəysə soyuq axan su ilə soyudmaq",
+      "Buz, yağ və məlhəm sürtmək, yapışmış geyimi dartıb çıxarmaq olmaz; yanığı sərin axar su ilə soyudun və təmiz, yapışmayan sarğı ilə örtün",
       "Steril, qeyri-yapışqan sarğı qoymaq",
       "Təmiz axan su ilə soyutmaq",
       "Təcili tibbi yardım çağırmaq"
@@ -7425,7 +7374,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Turşular və qələvilərdən baş verən kimyəvi yanıqlar zamanı ilk tibbi yardım necə göstərilir?",
     "options": [
-      "Quru kimyəvi maddəni mümkün olduqda təmizlə çərk, sonra bol axar su ilə ən az 20 dəqiqə yumaq; paltarı çıxarmaq və təcili yardım çağırmaq",
+      "Quru kimyəvi maddəni ehtiyatla fırçalayın, çirklənmiş geyimi çıxarın, dərini dərhal bol axar su ilə uzun müddət yuyun və təcili tibbi yardım çağırın",
       "Toksik turşu/qələvini digər kimyəvi ilə neytrallaşdırmaq",
       "Quru paltanı cəlb edilmiş sahədə qoymaq",
       "Yalnız isti hava ilə qurudmaq"
@@ -7437,9 +7386,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-232",
     "subject": "civil-defense",
-    "question": "Turşu və qələvi yanıqlarında su ilə yuyulduqdan sonra yanıq yerinə müvafiq olaraq nə tətbiq edilir?",
+    "question": "Turşu və qələvi yanıqlarında su ilə yuduqdan sonra neytrallaşdırıcı maddə sürtmək olarmı?",
     "options": [
-      "Kali/ su yumaqdan sonra həm turşu, həm qələvi yanığında neytrallaşdırıcı maddə tətbiq etməmək; təmiz steril sarğı və tibbi yardım",
+      "Xeyr. Neytrallaşdırıcı maddə sürtməyin; təmiz, yapışmayan sarğı qoyub tibbi yardım alın",
       "Turşu yanığına qələvi, qələvi yanığına turşu sürtmək",
       "Hər ikisinə sabunlu qarışıq sürtmək",
       "Hər ikisinə ağrıkəsici məlhəm sürtmək"
@@ -7451,9 +7400,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-233",
     "subject": "civil-defense",
-    "question": "Sulfat turşusundan baş vermiş yanıq yerini niyə su ilə yumaq olmaz və əvəzində nə sürtülür?",
+    "question": "Sulfat turşusu dəriyə düşdükdə ilkin yardım necə göstərilir?",
     "options": [
-      "Sulfat turşusu ilə dəri reaksiyasında su ilə dərhal bol yumaq; quru qatı maddə deyilsə tozla neytrallaşdırmamaq və paltaları çıxarmaq",
+      "Quru maddəni ehtiyatla fırçalayın, çirklənmiş geyimi çıxarın, dərini dərhal bol axar su ilə uzun müddət yuyun və təcili tibbi yardım çağırın",
       "Yalnız quru əhəng sürtmək",
       "Yalnız isti kompres",
       "Yalnız yağlı krema"
@@ -7465,9 +7414,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-234",
     "subject": "civil-defense",
-    "question": "Ürək fəaliyyətinin dayanmasını hansı əlamətlərə görə aşkar edirlər?",
+    "question": "Ürək dayanmasından şübhələnəndə ilk yardım göstərən şəxs hansı əlamətləri əsas götürməlidir?",
     "options": [
-      "Cavab, nəfəs və pulsun olmaması; şüurun iti və normal tənəffüsün dayandığını yoxlamaq",
+      "Zərərçəkən reaksiya vermir və normal nəfəs almır; təcili yardım çağırıb CPR/AED-yə başlayın. Nəbzi qeyri-peşəkar yoxlamamalıdır",
       "Yalnız soyuq tər",
       "Yalnız tərləmə",
       "Yalnız ağrı hissi"
@@ -7479,9 +7428,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-235",
     "subject": "civil-defense",
-    "question": "Süni tənəffüs zamanı zərərçəkənin ağciyərlərinə hava hansı tezliklə verilməlidir?",
+    "question": "Yetkinlərdə CPR zamanı döş qəfəsi basıları ilə nəfəsvermənin nisbəti və bası tempi necə olmalıdır?",
     "options": [
-      "Nəfəs vermə olmadan təkrarlanan CPR; Q, 100-120 bası/dəqiqə; nəfəs, CPR-dən fərqli standart qədər 5-6 saniyə sonra bir nəfəs",
+      "30 bası və 2 nəfəs; bası tempi dəqiqədə 100–120. Nəfəs vermək mümkün deyilsə, fasiləsiz basılara başlayın",
       "Hər saniyə süni nəfəs",
       "Hər 5 dəqiqə bir nəfəs",
       "Hər saat bir nəfəs"
@@ -7549,9 +7498,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-240",
     "subject": "civil-defense",
-    "question": "Ölümün obyektiv əlamətlərinə aşağıdakılardan hansı aiddir?",
+    "question": "Zərərçəkən reaksiya vermir və normal nəfəs almırsa, ilk yardım göstərən nə etməlidir?",
     "options": [
-      "Nəfəs və nəbzin tam yoxluğu, göz qapaqlarına işığa reaksiyanın olmaması və qəti bədən dəyişiklikləri kimi obyektiv hallar, yalnız mütəxəssis təsdiqləyir",
+      "Ürək dayanması kimi qəbul edib təcili yardım çağırmalı, CPR/AED-yə başlamalıdır; ölümü yalnız səlahiyyətli tibb mütəxəssisi təsdiqləyir",
       "Yalnız soyuq dəri",
       "Yalnız yuxulama",
       "Yalnız ağrının olmaması"
@@ -7577,9 +7526,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-242",
     "subject": "civil-defense",
-    "question": "Zəhərli ilan vurduqda ilk tibbi yardım göstərərkən ilan dişləyən yerdən yuxarıya nə qoyulur və nə üçün?",
+    "question": "Zəhərli ilan sancdıqda zədələnmiş ətrafın yuxarısına turna qoymaq lazımdırmı?",
     "options": [
-      "İlan dişləməsində turna və sənədsiz debriyaj/soruş tətbiq etməmək; yaralını sakit saxlayıb təcili yardım çağırmaq",
+      "Xeyr. Turna qoymayın; zərərçəkəni sakit və hərəkətsiz saxlayıb təcili tibbi yardım çağırın",
       "Dişləmə yuxarısında turna qoymaq",
       "Yaraya soruşla zəhəri udmaq",
       "Yaralıya isti su içirmək"
@@ -7591,9 +7540,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-243",
     "subject": "civil-defense",
-    "question": "İlan vurmuş yeri hansı məhlulla yuyurlar və ən təsirli müalicə vasitəsi nədir?",
+    "question": "İlan sancmasında ən təsirli müalicə nədir və zərərçəkənə necə kömək edilməlidir?",
     "options": [
-      "Yaraya su və sabunla yumaq, dişləri çıxarmaq deyil, zəhəri kəsmək/sormaq/yandırmaq yox; antibotlar mütəxəssis nəzarətində",
+      "Zəhərə qarşı zərdab (antivenom) xəstəxanada tibb işçiləri tərəfindən verilir; zərərçəkəni sakit saxlayıb dərhal təcili yardım çağırın",
       "Yalnız spirti yaraya tökmək",
       "Damarı turna ilə bağlamaq",
       "Yaranı ağızla sormaq"
@@ -7605,9 +7554,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-244",
     "subject": "civil-defense",
-    "question": "İlan vurmuş yaranıağızla soraraq zəhəri kənar edərkən hansı şərtə əməl olunmalıdır?",
+    "question": "İlan sancmasında zəhəri ağızla sormaq və ya yaranı kəsmək olarmı?",
     "options": [
-      "Zəhəri yaradan ağzla soruşma tətbiq etməmək; ağızda yara, soruş tələb olunmaz",
+      "Xeyr. Zəhəri sormayın və yaranı kəsməyin; zərərçəkəni sakit saxlayın və təcili tibbi yardım çağırın",
       "Ağzında yarıq olsa da sormaq olar",
       "İlk yardımçının zəhəri udması təhlükəsizdir",
       "Yaranı emdirib su içmək"
@@ -7649,7 +7598,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Arterial və venoz qanaxmaların tamamilə dayandırılması nə vaxt yerinə yetirilir?",
     "options": [
-      "Tam qanaxma dayandırma tibbi müayinə və mütəxəssis nəzarəti və zəruri əməliyyat/sarğı ilə yerinə yetirilir; ilk yardım dayanmaqla ilk mərhələdə məhduddur",
+      "Daimi hemostaz tibbi yardım zamanı səbəbə uyğun üsulla əldə edilir; ilk yardım qanaxmanı müvəqqəti nəzarətdə saxlayır",
       "Yalnız yaralı özü qoyduğu sarğıdayandırır",
       "Yalnız yaralının evə çatdığı anda",
       "Yalnız 24 saatdan sonra"
@@ -7661,7 +7610,7 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-248",
     "subject": "civil-defense",
-    "question": "Zədələnmiş ətrafları, sınıq olmayan hallarda belə, şinadan istifadə etməklə tərpənməz vəziyyətə salmaq necə adlanır?",
+    "question": "Zədələnmiş ətrafı hərəkətsiz vəziyyətə gətirmək necə adlanır?",
     "options": [
       "İmmobilizasiya",
       "Sanitariya təmizlənməsi",
@@ -7747,7 +7696,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Köçürmə tədbirlərinin həyata keçirilməsi nə vaxt olur?",
     "options": [
-      "Sülh və müharibə dövrlərində təhlükə/özəl fəlakət yarananda əvvəlcədən və ya təcili olaraq",
+      "Sülh və müharibə dövrlərində fövqəladə hadisə təhlükəsi yarananda, əvvəlcədən planlı və ya təxirəsalınmaz qaydada",
       "Yalnız müharibə bitdikdən sonra",
       "Yalnız təyinat günü",
       "Yalnız kənd işindən sonra"
@@ -7913,9 +7862,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-266",
     "subject": "civil-defense",
-    "question": "Köçürülən əhalinin yerləşdirilməsi üçün təhlükəsiz zonanın seçilməsində əsas nə götürülür?",
+    "question": "Fəaliyyətini davam etdirən müəssisələrin işçiləri üçün təhlükəsiz zona ilə iş yeri arasındakı gediş vaxtı hansı həddi aşmamalıdır?",
     "options": [
-      "İş yerinə ən çox 4 saat sərf olunan və təhlükəsiz məskunlaşma zonası",
+      "Ən çoxu 4 saat",
       "Ən yaxın dükan",
       "İş yeri yanındakı hədəf",
       "Yalnız paytaxt"
@@ -7937,20 +7886,6 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "weight": 1,
     "source": "Dərslik, səh. 221"
-  },
-  {
-    "id": "mulki-mudafie-268",
-    "subject": "civil-defense",
-    "question": "Fəaliyyətini davam etdirən müəssisələrin işçilərinin təhlükəsiz zonadan iş yerinə gətirilməsi və geri aparılması üçün nəzərdə tutulan maksimal vaxt nə qədərdir?",
-    "options": [
-      "Ən çoxu 4 saat",
-      "8 saat",
-      "12 saat",
-      "24 saat"
-    ],
-    "correctIndex": 0,
-    "weight": 1,
-    "source": "Dərslik, səh. 221,225"
   },
   {
     "id": "mulki-mudafie-269",
@@ -8179,9 +8114,9 @@ window.QUESTIONS = [
   {
     "id": "mulki-mudafie-285",
     "subject": "civil-defense",
-    "question": "QP-5 əleyhqazının QP-5 əleyhqazından əsas fərqi nədir?",
+    "question": "QP-5 və QP-5M əleyhqazlarının əsas fərqi nədir?",
     "options": [
-      "QP-5 və QP-5M arasında əsas fərq: QP-5M üzlüyündə membranlı (danışıq) mexanizmi olan çanta/şlem-maska variantı var",
+      "QP-5M-in üzlük hissəsində danışıq üçün membranlı mexanizm var",
       "QP-5M su içmə tərtibatı var",
       "QP-5M yalnız 4 yaşlılar üçün",
       "QP-5M dəmir kostyumdur"
@@ -8293,7 +8228,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "R-2 və R-2D respiratorları təyinatına və mühafizə müddətinə görə necə fərqlənir?",
     "options": [
-      "R-2 yaşlılar üçün təkrar istifadə və 12 saatadək mühafizə; R-2D uşaqlar üçün 4 saat fasiləsiz mühafizə",
+      "Dərslikdə R-2 böyüklər üçün 12 saatadək, R-2D uşaqlar üçün 4 saat fasiləsiz mühafizə vasitəsi kimi göstərilir; faktiki istifadə müddəti məhsul təlimatına tabedir",
       "R-2 yalnız uşaqlar, R-2D yalnız yaşlılar üçündür",
       "R-2 bir dəqiqə, R-2D 24 saat",
       "Eyni növdür"
@@ -8377,7 +8312,7 @@ window.QUESTIONS = [
     "subject": "civil-defense",
     "question": "Dəm qazından hansı əleyhqazlar qoruyur?",
     "options": [
-      "Hopkalit patronlu təcridedici oksigen/kimyəvi əleyhqazlar",
+      "Adi süzücü-uducu qutu dəm qazını tutmur; uyğun hopkalit patronu taxılmış süzücü əleyhqaz istifadə olunur. Oksigen çatışmazlığı və ya naməlum mühitdə filtrli əleyhqaz əvəzinə izolyasiyaedici nəfəs aparatı tələb olunur",
       "Adi pambıq maska",
       "Adi süzən R-2",
       "Adi toz maska"
@@ -8575,7 +8510,7 @@ window.THEORY_QUESTIONS = [
     "id": "multikulturalizm-nəzəri-25",
     "subject": "multiculturalism",
     "question": "25. Multikulturalizm siyasətinin həyata keçirilməsində Azərbaycan Respublikasının beynəlxalq təşkilatlarla əməkdaşlığının əhəmiyyəti.",
-    "answer": "Azərbaycan BMT, UNESCO, Avropa Şurası, İSESKO, ATƏT və digər qurumlarla əməkdaşlıq edir. Bu əməkdaşlıq hüquq və azlıqların qorunması standartlarını, mədəniyyətlərarası dialoqu və beynəlxalq forumların keçirilməsini dəstəkləyir.",
+    "answer": "Azərbaycan BMT, UNESCO, Avropa Şurası, ICESCO (əvvəlki İSESKO), ATƏT və digər qurumlarla əməkdaşlıq edir. Bu əməkdaşlıq hüquq və azlıqların qorunması standartlarını, mədəniyyətlərarası dialoqu və beynəlxalq forumların keçirilməsini dəstəkləyir.",
     "source": "Mühazirə 8"
   },
   {

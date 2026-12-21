@@ -445,6 +445,7 @@ main { min-height: 0; }
 .question-subject { color: var(--accent); font-size: 9px; font-weight: 700; letter-spacing: .5px; }
 .question-entry h3 { margin: 7px 0 9px; font-size: 12px; line-height: 1.5; }
 .question-correct-answer { margin: 0; color: var(--green); font-size: 14px; font-weight: 600; line-height: 1.5; }
+.question-note { margin: 8px 0 0; color: var(--text-muted); font-size: 12px; line-height: 1.5; }
 .question-list-heading { margin: 18px 0 0; font-size: 14px; }
 .theory-answer { margin: 0; color: var(--text-muted); font-size: 14px; line-height: 1.55; }
 .install-dialog { width: min(calc(100% - 32px), 370px); }
