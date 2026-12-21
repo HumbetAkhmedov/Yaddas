@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#101412">
+    <meta name="description" content="Oflayn işləyən, sualları təkrara əsaslanan imtahan məşqçisi.">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Yaddaş — İmtahan məşqi</title>
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" href="./icons/icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="./icons/icon-192.png">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./questions.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="scoreboard" id="scoreboard" aria-label="Cavab statistikası" hidden>
+          <span class="score-item score-correct"><span>Düz</span><strong id="correct-count" aria-live="polite">0</strong></span>
+          <span class="score-item score-wrong"><span>Səhv</span><strong id="wrong-count" aria-live="polite">0</strong></span>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-button" id="stats-toggle" type="button" aria-label="Statistikanı aç" title="Statistika" hidden>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19V9m5 10V5m5 14v-7m5 7V3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M2.5 21h19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+          <button class="questions-button" id="questions-toggle" type="button" aria-haspopup="dialog" aria-label="Bütün suallar və cavablar">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 4.75A2.75 2.75 0 0 1 8.75 2H20v17H8.75A2.75 2.75 0 0 0 6 21.75v-17Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6 5v16.75M10 7h6m-6 4h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <span>Suallar</span>
+          </button>
+          <button class="icon-button" id="theme-toggle" type="button" aria-label="Açıq rejimə keç" title="Görünüşü dəyiş">
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="3.7" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2m0 15v2m9.5-9.5h-2m-15 0h-2m16.22-6.72-1.42 1.42M6.7 17.3l-1.42 1.42m13.44 0-1.42-1.42M6.7 6.7 5.28 5.28" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 15.1A8.55 8.55 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="category-screen" id="category-screen" aria-labelledby="category-title">
+          <div class="category-content">
+            <h1 id="category-title">Mövzu seç</h1>
+            <p>Başlamaq üçün mövzunu seç.</p>
+            <div class="category-options">
+              <button class="category-button" type="button" data-subject="multiculturalism">
+                <span class="category-button-copy">
+                  <span>Multikulturalizm</span>
+                  <span class="category-stats">
+                    <span class="score-correct">Düz <strong data-category-correct="multiculturalism">0</strong></span>
+                    <span aria-hidden="true">·</span>
+                    <span class="score-wrong">Səhv <strong data-category-wrong="multiculturalism">0</strong></span>
+                  </span>
+                </span>
+                <span class="category-arrow" aria-hidden="true">→</span>
+              </button>
+              <button class="category-button" type="button" data-subject="civil-defense">
+                <span class="category-button-copy">
+                  <span>Mülki müdafiə</span>
+                  <span class="category-stats">
+                    <span class="score-correct">Düz <strong data-category-correct="civil-defense">0</strong></span>
+                    <span aria-hidden="true">·</span>
+                    <span class="score-wrong">Səhv <strong data-category-wrong="civil-defense">0</strong></span>
+                  </span>
+                </span>
+                <span class="category-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="quiz-card" id="quiz-screen" aria-labelledby="question-text" hidden>
+          <div class="quiz-topline">
+            <button class="back-button" id="category-back" type="button" aria-label="Mövzu seçiminə qayıt">←</button>
+            <span class="subject-label" id="subject-label"></span>
+            <span class="question-counter" id="question-counter">SUAL <strong>01</strong></span>
+            <div class="timer" id="timer" role="timer" aria-label="60 saniyə qalıb">
+              <svg class="timer-ring" viewBox="0 0 40 40" aria-hidden="true">
+                <circle class="timer-track" cx="20" cy="20" r="16"></circle>
+                <circle class="timer-progress" id="timer-progress" cx="20" cy="20" r="16"></circle>
+              </svg>
+              <span id="timer-value">60</span>
+            </div>
+          </div>
+          <div class="question-content">
+            <h2 id="question-text">Sual yüklənir...</h2>
+          </div>
+          <div class="answer-area">
+            <div class="options-list" id="options-list" role="group" aria-label="Cavab variantları"></div>
+            <div class="feedback" id="feedback" aria-live="polite" hidden>
+              <span class="feedback-symbol" id="feedback-symbol" aria-hidden="true"></span>
+              <span id="feedback-text"></span>
+              <button class="next-button" id="next-button" type="button">Növbəti sual <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+        </section>
+
+        <dialog class="stats-dialog" id="stats-dialog" aria-labelledby="stats-heading">
+          <section class="stats-card">
+            <div class="stats-heading-row">
+              <div>
+                <span class="section-kicker">NƏTİCƏLƏRİN</span>
+                <h2 id="stats-heading">Statistika</h2>
+              </div>
+              <button class="icon-button close-button" id="stats-close" type="button" aria-label="Bağla">×</button>
+            </div>
+            <span class="accuracy-badge" id="accuracy-badge">0% dəqiqlik</span>
+            <div class="accuracy-track" aria-hidden="true"><span id="accuracy-bar"></span></div>
+            <div class="stats-summary">
+              <span><span class="legend-dot correct-dot"></span>Düz <strong id="stats-correct-count">0</strong></span>
+              <span><span class="legend-dot wrong-dot"></span>Səhv <strong id="stats-wrong-count">0</strong></span>
+              <span class="stats-total"><strong id="stats-total">0</strong> cəhd</span>
+            </div>
+            <div class="mistakes-section">
+              <div class="mistakes-title"><span>Ən çox səhv edilənlər</span><span class="mistakes-caption">səhv sayı</span></div>
+              <ol class="mistakes-list" id="mistakes-list"></ol>
+              <p class="empty-mistakes" id="empty-mistakes">Hələ səhv cavab yoxdur.</p>
+            </div>
+            <button class="reset-button" id="reset-button" type="button">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3.3 8a6.8 6.8 0 1 1 .3 4.7M3.3 8V3.8M3.3 8h4.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 6.8v3.5l2.2 1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Statistikanı sıfırla
+            </button>
+          </section>
+        </dialog>
+
+        <dialog class="questions-dialog" id="questions-dialog" aria-labelledby="questions-heading">
+          <section class="questions-card">
+            <div class="stats-heading-row">
+              <div>
+                <span class="section-kicker">SUALLAR BANKI</span>
+                <h2 id="questions-heading">Suallar və cavablar</h2>
+              </div>
+              <button class="icon-button close-button" id="questions-close" type="button" aria-label="Bağla">×</button>
+            </div>
+            <div class="question-filters">
+              <label class="visually-hidden" for="question-search">Sual və cavablarda axtar</label>
+              <input id="question-search" type="search" placeholder="Sual və cavab axtar" autocomplete="off">
+              <label class="visually-hidden" for="question-subject-filter">Mövzuya görə süz</label>
+              <select id="question-subject-filter">
+                <option value="all">Bütün mövzular</option>
+                <option value="multiculturalism">Multikulturalizm</option>
+                <option value="civil-defense">Mülki müdafiə</option>
+              </select>
+            </div>
+            <p class="question-results" id="questions-results" aria-live="polite"></p>
+            <div class="questions-list" id="questions-list"></div>
+          </section>
+        </dialog>
+      </main>
+
+      <dialog class="install-dialog" id="install-dialog" aria-labelledby="install-heading">
+        <section class="install-card">
+          <span class="section-kicker">TELEFONDA SAXLA</span>
+          <h2 id="install-heading">Əsas ekrana əlavə edilsin?</h2>
+          <p id="install-message">Tətbiqi ana ekrandan aç, internetsiz də istifadə et.</p>
+          <div class="install-actions">
+            <button class="install-later" id="install-dismiss" type="button">Sonra</button>
+            <button class="install-confirm" id="install-accept" type="button">Əlavə et</button>
+          </div>
+        </section>
+      </dialog>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </body>
+</html>
