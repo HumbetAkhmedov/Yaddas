@@ -337,18 +337,12 @@
         .join(" · ");
       const title = document.createElement("h3");
       title.textContent = question.question;
-      const answers = document.createElement("ol");
-      answers.className = "question-answers";
-      question.options.forEach((option, index) => {
-        const answer = document.createElement("li");
-        answer.textContent = option;
-        if (index === question.correctIndex) {
-          answer.className = "is-answer";
-          answer.setAttribute("aria-label", `Düzgün cavab: ${option}`);
-        }
-        answers.append(answer);
-      });
-      card.append(subject, title, answers);
+      const correctAnswer = question.options[question.correctIndex];
+      const answer = document.createElement("p");
+      answer.className = "question-correct-answer";
+      answer.textContent = correctAnswer;
+      answer.setAttribute("aria-label", `Düzgün cavab: ${correctAnswer}`);
+      card.append(subject, title, answer);
       return card;
     });
     const theoryHeading = document.createElement("h3");
